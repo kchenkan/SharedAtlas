@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "release": "published-results-20261101",
+    "source_report_artifact_id": "repo:build/experiments/paper_table2_fresh_box_20261101_v1/results.json",
+    "source_report_sha256": "35ec41aeef883c410f08d2580620c1730f03d919996c2c80e632c400ca113521",
+    "manuscript_artifact_id": "repo:paper/main.tex",
+    "manuscript_sha256": "51b6c2d07c7f97b1e47c3b1ed5895d3fbacd016ffa58d9445945e6acbf9988da",
+    "path_policy": "repo: identifiers are provenance IDs in the study workspace, not bundled files",
+    "method_runs_performed_by_export": 0,
+    "scope": "Published 470-record report, fresh BoxCutter Standalone22, unchanged Sketchfab25 and current historical Table3; no unpublished follow-up ablation"
+  },
+  "export_utility": {
+    "path": "results/prepare_exports.py",
+    "sha256": "af5cacba8054ca6c1f0c254c017c33fde597bcafffbcfe421ddf5e7651db885f",
+    "bytes": 23639
+  },
+  "plan_utility": {
+    "path": "data/prepare_experiments.py",
+    "sha256": "8532ba31b6fe6fb871484b6d78c988ebd2d70b78dd015829a605448ecd6966a9",
+    "bytes": 16958,
+    "validation_status": "source review only; no plan execution, test, algorithm, or QA run"
+  },
+  "files": [
+    {
+      "path": "results/final_records.json",
+      "bytes": 2120112,
+      "sha256": "9869c1741ddd0bdceca97ab378adcdf2c2ac0c1907d80374cfbb193a4de7271f"
+    },
+    {
+      "path": "results/ablation_records.json",
+      "bytes": 377147,
+      "sha256": "004eb49cac6561d5ac815066bc9cb739cf66ea6753917d4f2c530b7227c7ce3d"
+    },
+    {
+      "path": "results/table_1.json",
+      "bytes": 21832,
+      "sha256": "626f2e4b70e609f25bd822f2bd5cef956212c67593a9dc1fd372e701e5433cda"
+    },
+    {
+      "path": "results/table_2.json",
+      "bytes": 22246,
+      "sha256": "4116beb7d17b5e4111b3e622a95e999bb6345ad98bfdf2c8f1f1a824784d015b"
+    },
+    {
+      "path": "results/table_3.json",
+      "bytes": 19119,
+      "sha256": "1af129e292db3e0336ef0275bfc6c3bc9dcbb0b482f92f8066cb3bd02e4de281"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 11793,
+      "sha256": "29f679e3d0ac87e1cd34542d688f525cb284ef66282bc6cbfaabaee4f8236674"
+    },
+    {
+      "path": "data/asset_inventory.json",
+      "bytes": 73832,
+      "sha256": "b358754e6ac3e98720971e4abb3c705731f69a831e36bb17ea67a97c92cdcaab"
+    },
+    {
+      "path": "data/upstream_sources.json",
+      "bytes": 7360,
+      "sha256": "a56f692d54d01dc8cf0ce86f598dfecc5da9866923e6f4f84b15b728d938ca85"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 5388,
+      "sha256": "34982930047f2b5c8b7feb7c1ac4d293e17029650276bb7a49a4e5bd27c9d7d6"
+    },
+    {
+      "path": "results/README.md",
+      "bytes": 3543,
+      "sha256": "42b6f940b5822707dd18846f96bb2d6cb0e62f8b960bdd8b49cd3a4ee8b8155b"
+    }
+  ],
+  "raw_assets_copied": 0,
+  "native_or_method_runs": 0
+}

@@ -1,0 +1,548 @@
+{
+  "id": "boxcutter_2018_official_67",
+  "name": "BoxCutter-67 official source-UV corpus",
+  "selection": "All 67 input.obj atlas/panel instances in the official results archive",
+  "input_mode": "source-uv",
+  "quality_signal": "continuous diagnostic RGB; BoxCutter inputs do not contain production textures",
+  "source_archive": "D:\\ResearchProjects\\SharedAtlas\\data\\external\\boxcutter\\BoxCutter_Results.zip",
+  "source_archive_sha256": "8c355c24f2df66d9b048e80af4e6e49ef4da70a5927ba9e6a5cd6a712e8b4a07",
+  "source_classification": "exact public BoxCutter inputs; same-input packing re-evaluation",
+  "assets": [
+    {
+      "id": "autocuts_armadillo",
+      "label": "Autocuts/armadillo",
+      "mesh": "Autocuts/armadillo/input.obj",
+      "source_parameterization": "Autocuts",
+      "source_model": "armadillo",
+      "input_resolution": 1024
+    },
+    {
+      "id": "autocuts_elk",
+      "label": "Autocuts/elk",
+      "mesh": "Autocuts/elk/input.obj",
+      "source_parameterization": "Autocuts",
+      "source_model": "elk",
+      "input_resolution": 1024
+    },
+    {
+      "id": "autocuts_girl",
+      "label": "Autocuts/girl",
+      "mesh": "Autocuts/girl/input.obj",
+      "source_parameterization": "Autocuts",
+      "source_model": "girl",
+      "input_resolution": 1024
+    },
+    {
+      "id": "autocuts_octo",
+      "label": "Autocuts/octo",
+      "mesh": "Autocuts/octo/input.obj",
+      "source_parameterization": "Autocuts",
+      "source_model": "octo",
+      "input_resolution": 1024
+    },
+    {
+      "id": "bd_aircraft",
+      "label": "BD/aircraft",
+      "mesh": "BD/aircraft/input.obj",
+      "source_parameterization": "BD",
+      "source_model": "aircraft",
+      "input_resolution": 1024
+    },
+    {
+      "id": "bd_cup",
+      "label": "BD/cup",
+      "mesh": "BD/cup/input.obj",
+      "source_parameterization": "BD",
+      "source_model": "cup",
+      "input_resolution": 1024
+    },
+    {
+      "id": "d_charts_bunny",
+      "label": "D-Charts/bunny",
+      "mesh": "D-Charts/bunny/input.obj",
+      "source_parameterization": "D-Charts",
+      "source_model": "bunny",
+      "input_resolution": 1024
+    },
+    {
+      "id": "d_charts_fandisk",
+      "label": "D-Charts/fandisk",
+      "mesh": "D-Charts/fandisk/input.obj",
+      "source_parameterization": "D-Charts",
+      "source_model": "fandisk",
+      "input_resolution": 1024
+    },
+    {
+      "id": "d_charts_feline",
+      "label": "D-Charts/feline",
+      "mesh": "D-Charts/feline/input.obj",
+      "source_parameterization": "D-Charts",
+      "source_model": "feline",
+      "input_resolution": 1024
+    },
+    {
+      "id": "d_charts_gargoyle",
+      "label": "D-Charts/gargoyle",
+      "mesh": "D-Charts/gargoyle/input.obj",
+      "source_parameterization": "D-Charts",
+      "source_model": "gargoyle",
+      "input_resolution": 1024
+    },
+    {
+      "id": "d_charts_horse",
+      "label": "D-Charts/horse",
+      "mesh": "D-Charts/horse/input.obj",
+      "source_parameterization": "D-Charts",
+      "source_model": "horse",
+      "input_resolution": 1024
+    },
+    {
+      "id": "dapper_bird",
+      "label": "Dapper/bird",
+      "mesh": "Dapper/bird/input.obj",
+      "source_parameterization": "Dapper",
+      "source_model": "bird",
+      "input_resolution": 1024
+    },
+    {
+      "id": "dapper_duck",
+      "label": "Dapper/duck",
+      "mesh": "Dapper/duck/input.obj",
+      "source_parameterization": "Dapper",
+      "source_model": "duck",
+      "input_resolution": 1024
+    },
+    {
+      "id": "dapper_excavator",
+      "label": "Dapper/excavator",
+      "mesh": "Dapper/excavator/input.obj",
+      "source_parameterization": "Dapper",
+      "source_model": "excavator",
+      "input_resolution": 1024
+    },
+    {
+      "id": "dapper_jordan",
+      "label": "Dapper/jordan",
+      "mesh": "Dapper/jordan/input.obj",
+      "source_parameterization": "Dapper",
+      "source_model": "jordan",
+      "input_resolution": 1024
+    },
+    {
+      "id": "dapper_tower",
+      "label": "Dapper/tower",
+      "mesh": "Dapper/tower/input.obj",
+      "source_parameterization": "Dapper",
+      "source_model": "tower",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_aircraft",
+      "label": "HGP/aircraft",
+      "mesh": "HGP/aircraft/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "aircraft",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_armadillo",
+      "label": "HGP/armadillo",
+      "mesh": "HGP/armadillo/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "armadillo",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_armchair",
+      "label": "HGP/armchair",
+      "mesh": "HGP/armchair/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "armchair",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_blade",
+      "label": "HGP/blade",
+      "mesh": "HGP/blade/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "blade",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_camel",
+      "label": "HGP/camel",
+      "mesh": "HGP/camel/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "camel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_cow2",
+      "label": "HGP/cow2",
+      "mesh": "HGP/cow2/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "cow2",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_cup",
+      "label": "HGP/cup",
+      "mesh": "HGP/cup/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "cup",
+      "input_resolution": 1024
+    },
+    {
+      "id": "hgp_ramses",
+      "label": "HGP/ramses",
+      "mesh": "HGP/ramses/input.obj",
+      "source_parameterization": "HGP",
+      "source_model": "ramses",
+      "input_resolution": 1024
+    },
+    {
+      "id": "igm_aircraft",
+      "label": "IGM/aircraft",
+      "mesh": "IGM/aircraft/input.obj",
+      "source_parameterization": "IGM",
+      "source_model": "aircraft",
+      "input_resolution": 1024
+    },
+    {
+      "id": "igm_camel",
+      "label": "IGM/camel",
+      "mesh": "IGM/camel/input.obj",
+      "source_parameterization": "IGM",
+      "source_model": "camel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "igm_cup",
+      "label": "IGM/cup",
+      "mesh": "IGM/cup/input.obj",
+      "source_parameterization": "IGM",
+      "source_model": "cup",
+      "input_resolution": 1024
+    },
+    {
+      "id": "isocharts_feline",
+      "label": "Isocharts/feline",
+      "mesh": "Isocharts/feline/input.obj",
+      "source_parameterization": "Isocharts",
+      "source_model": "feline",
+      "input_resolution": 1024
+    },
+    {
+      "id": "isocharts_gargoyle",
+      "label": "Isocharts/gargoyle",
+      "mesh": "Isocharts/gargoyle/input.obj",
+      "source_parameterization": "Isocharts",
+      "source_model": "gargoyle",
+      "input_resolution": 1024
+    },
+    {
+      "id": "isocharts_horse",
+      "label": "Isocharts/horse",
+      "mesh": "Isocharts/horse/input.obj",
+      "source_parameterization": "Isocharts",
+      "source_model": "horse",
+      "input_resolution": 1024
+    },
+    {
+      "id": "miq_aircraft",
+      "label": "MIQ/aircraft",
+      "mesh": "MIQ/aircraft/input.obj",
+      "source_parameterization": "MIQ",
+      "source_model": "aircraft",
+      "input_resolution": 1024
+    },
+    {
+      "id": "miq_camel",
+      "label": "MIQ/camel",
+      "mesh": "MIQ/camel/input.obj",
+      "source_parameterization": "MIQ",
+      "source_model": "camel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "miq_cup",
+      "label": "MIQ/cup",
+      "mesh": "MIQ/cup/input.obj",
+      "source_parameterization": "MIQ",
+      "source_model": "cup",
+      "input_resolution": 1024
+    },
+    {
+      "id": "rgp_aircraft",
+      "label": "RGP/aircraft",
+      "mesh": "RGP/aircraft/input.obj",
+      "source_parameterization": "RGP",
+      "source_model": "aircraft",
+      "input_resolution": 1024
+    },
+    {
+      "id": "rgp_camel",
+      "label": "RGP/camel",
+      "mesh": "RGP/camel/input.obj",
+      "source_parameterization": "RGP",
+      "source_model": "camel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "rgp_cup",
+      "label": "RGP/cup",
+      "mesh": "RGP/cup/input.obj",
+      "source_parameterization": "RGP",
+      "source_model": "cup",
+      "input_resolution": 1024
+    },
+    {
+      "id": "rgp_mannequin",
+      "label": "RGP/mannequin",
+      "mesh": "RGP/mannequin/input.obj",
+      "source_parameterization": "RGP",
+      "source_model": "mannequin",
+      "input_resolution": 1024
+    },
+    {
+      "id": "rgp_maxplanck",
+      "label": "RGP/maxplanck",
+      "mesh": "RGP/maxplanck/input.obj",
+      "source_parameterization": "RGP",
+      "source_model": "maxplanck",
+      "input_resolution": 1024
+    },
+    {
+      "id": "rgp_santa",
+      "label": "RGP/santa",
+      "mesh": "RGP/santa/input.obj",
+      "source_parameterization": "RGP",
+      "source_model": "santa",
+      "input_resolution": 1024
+    },
+    {
+      "id": "scaffolding_dancer2",
+      "label": "Scaffolding/dancer2",
+      "mesh": "Scaffolding/dancer2/input.obj",
+      "source_parameterization": "Scaffolding",
+      "source_model": "dancer2",
+      "input_resolution": 1024
+    },
+    {
+      "id": "scaffolding_fertility",
+      "label": "Scaffolding/fertility",
+      "mesh": "Scaffolding/fertility/input.obj",
+      "source_parameterization": "Scaffolding",
+      "source_model": "fertility",
+      "input_resolution": 1024
+    },
+    {
+      "id": "scaffolding_fish",
+      "label": "Scaffolding/fish",
+      "mesh": "Scaffolding/fish/input.obj",
+      "source_parameterization": "Scaffolding",
+      "source_model": "fish",
+      "input_resolution": 1024
+    },
+    {
+      "id": "scaffolding_moai",
+      "label": "Scaffolding/moai",
+      "mesh": "Scaffolding/moai/input.obj",
+      "source_parameterization": "Scaffolding",
+      "source_model": "moai",
+      "input_resolution": 1024
+    },
+    {
+      "id": "scaffolding_rockerarm",
+      "label": "Scaffolding/rockerarm",
+      "mesh": "Scaffolding/rockerarm/input.obj",
+      "source_parameterization": "Scaffolding",
+      "source_model": "rockerarm",
+      "input_resolution": 1024
+    },
+    {
+      "id": "scaffolding_venus",
+      "label": "Scaffolding/venus",
+      "mesh": "Scaffolding/venus/input.obj",
+      "source_parameterization": "Scaffolding",
+      "source_model": "venus",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_beethoven",
+      "label": "Seamster/beethoven",
+      "mesh": "Seamster/beethoven/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "beethoven",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_bull",
+      "label": "Seamster/bull",
+      "mesh": "Seamster/bull/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "bull",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_bunny",
+      "label": "Seamster/bunny",
+      "mesh": "Seamster/bunny/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "bunny",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_camel",
+      "label": "Seamster/camel",
+      "mesh": "Seamster/camel/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "camel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_cat",
+      "label": "Seamster/cat",
+      "mesh": "Seamster/cat/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "cat",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_cow",
+      "label": "Seamster/cow",
+      "mesh": "Seamster/cow/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "cow",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_dinosaur",
+      "label": "Seamster/dinosaur",
+      "mesh": "Seamster/dinosaur/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "dinosaur",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_eight",
+      "label": "Seamster/eight",
+      "mesh": "Seamster/eight/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "eight",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_feline",
+      "label": "Seamster/feline",
+      "mesh": "Seamster/feline/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "feline",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_fender",
+      "label": "Seamster/fender",
+      "mesh": "Seamster/fender/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "fender",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_gargoyle",
+      "label": "Seamster/gargoyle",
+      "mesh": "Seamster/gargoyle/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "gargoyle",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_head",
+      "label": "Seamster/head",
+      "mesh": "Seamster/head/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "head",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_horse",
+      "label": "Seamster/horse",
+      "mesh": "Seamster/horse/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "horse",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_knot",
+      "label": "Seamster/knot",
+      "mesh": "Seamster/knot/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "knot",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_pig",
+      "label": "Seamster/pig",
+      "mesh": "Seamster/pig/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "pig",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_rabbit",
+      "label": "Seamster/rabbit",
+      "mesh": "Seamster/rabbit/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "rabbit",
+      "input_resolution": 1024
+    },
+    {
+      "id": "seamster_triceratops",
+      "label": "Seamster/triceratops",
+      "mesh": "Seamster/triceratops/input.obj",
+      "source_parameterization": "Seamster",
+      "source_model": "triceratops",
+      "input_resolution": 1024
+    },
+    {
+      "id": "smo_aircraft",
+      "label": "SMO/aircraft",
+      "mesh": "SMO/aircraft/input.obj",
+      "source_parameterization": "SMO",
+      "source_model": "aircraft",
+      "input_resolution": 1024
+    },
+    {
+      "id": "smo_beetle",
+      "label": "SMO/beetle",
+      "mesh": "SMO/beetle/input.obj",
+      "source_parameterization": "SMO",
+      "source_model": "beetle",
+      "input_resolution": 1024
+    },
+    {
+      "id": "smo_bozbezbozzel",
+      "label": "SMO/bozbezbozzel",
+      "mesh": "SMO/bozbezbozzel/input.obj",
+      "source_parameterization": "SMO",
+      "source_model": "bozbezbozzel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "smo_camel",
+      "label": "SMO/camel",
+      "mesh": "SMO/camel/input.obj",
+      "source_parameterization": "SMO",
+      "source_model": "camel",
+      "input_resolution": 1024
+    },
+    {
+      "id": "smo_cup",
+      "label": "SMO/cup",
+      "mesh": "SMO/cup/input.obj",
+      "source_parameterization": "SMO",
+      "source_model": "cup",
+      "input_resolution": 1024
+    }
+  ]
+}

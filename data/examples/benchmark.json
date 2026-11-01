@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "dataset_id": "sharedatlas_synthetic_smoke",
+  "root": ".",
+  "assets": [
+    {
+      "id": "four_split_rectangles",
+      "mesh": "four_split_rectangles.obj",
+      "repeat_manifest": "four_split_rectangles_repeats.json",
+      "repeat_bin": "high",
+      "tags": ["exact-repeat", "synchronized-merge"]
+    },
+    {
+      "id": "four_squares",
+      "mesh": "four_squares.obj",
+      "repeat_manifest": "four_squares_repeats.json",
+      "repeat_bin": "high",
+      "tags": ["exact-repeat", "reuse-only"]
+    },
+    {
+      "id": "identity_square",
+      "mesh": "identity_square.obj",
+      "repeat_bin": "low",
+      "tags": ["no-repeat", "control"]
+    }
+  ]
+}

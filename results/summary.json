@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "release": "published-results-20261101",
+    "source_report_artifact_id": "repo:build/experiments/paper_table2_fresh_box_20261101_v1/results.json",
+    "source_report_sha256": "35ec41aeef883c410f08d2580620c1730f03d919996c2c80e632c400ca113521",
+    "manuscript_artifact_id": "repo:paper/main.tex",
+    "manuscript_sha256": "51b6c2d07c7f97b1e47c3b1ed5895d3fbacd016ffa58d9445945e6acbf9988da",
+    "path_policy": "repo: identifiers are provenance IDs in the study workspace, not bundled files",
+    "method_runs_performed_by_export": 0,
+    "scope": "Published 470-record report, fresh BoxCutter Standalone22, unchanged Sketchfab25 and current historical Table3; no unpublished follow-up ablation"
+  },
+  "counts": {
+    "fixed-budget": {
+      "attempted": 235,
+      "accepted": 226,
+      "complete_cost_records": 235,
+      "status_counts": {
+        "ok": 226,
+        "no_valid_selected_output": 3,
+        "final_qa_failed": 6
+      }
+    },
+    "texture-size": {
+      "attempted": 235,
+      "accepted": 229,
+      "complete_cost_records": 229,
+      "status_counts": {
+        "ok": 229,
+        "invalid": 6
+      }
+    }
+  },
+  "historical_counts": {
+    "final_records": 470,
+    "fixed_method_attempts_including_censored_history": 240,
+    "texture_conditioned_attempts_including_repair_history": 49,
+    "accepted_gutter3_cases": [
+      "saw_bidenhander_sword"
+    ]
+  },
+  "claims": {
+    "boxcutter67": {
+      "conditioned": {
+        "n": 22,
+        "sum_texels": 5180076,
+        "sum_per_asset_smallest_baseline_texels": 8162428,
+        "summed_texel_reduction": 0.3653755965749407
+      },
+      "standalone": {
+        "n": 22,
+        "sum_texels": 5590156,
+        "sum_per_asset_smallest_baseline_texels": 8162428,
+        "summed_texel_reduction": 0.31513564346295
+      }
+    },
+    "sketchfab64": {
+      "conditioned": {
+        "n": 25,
+        "sum_texels": 13338305,
+        "sum_per_asset_smallest_baseline_texels": 18303187,
+        "summed_texel_reduction": 0.2712577869635491
+      },
+      "standalone": {
+        "n": 25,
+        "sum_texels": 14056853,
+        "sum_per_asset_smallest_baseline_texels": 18303187,
+        "summed_texel_reduction": 0.23199970584357799
+      }
+    },
+    "total": {
+      "conditioned": {
+        "n": 47,
+        "sum_texels": 18518381,
+        "sum_per_asset_smallest_baseline_texels": 26465615,
+        "summed_texel_reduction": 0.3002852569267709
+      },
+      "standalone": {
+        "n": 47,
+        "sum_texels": 19647009,
+        "sum_per_asset_smallest_baseline_texels": 26465615,
+        "summed_texel_reduction": 0.2576401870880386
+      }
+    }
+  },
+  "pairings": [
+    {
+      "dataset": "boxcutter67",
+      "method": "conditioned",
+      "baseline": "chameleon_reference",
+      "common_n": 22,
+      "ours_sum_texels": 5180076,
+      "baseline_sum_texels": 9341444,
+      "summed_texel_reduction": 0.4454737404623953,
+      "size_wins": 21,
+      "size_ties": 1,
+      "size_losses": 0,
+      "ours_mean_runtime": 215.61305080454488,
+      "baseline_mean_runtime": 1.59611244091436,
+      "ours_mean_peak_mib": 264.7111150568182,
+      "baseline_mean_peak_mib": 120.59321732954545
+    },
+    {
+      "dataset": "boxcutter67",
+      "method": "conditioned",
+      "baseline": "fastatlas_official_shader_port",
+      "common_n": 22,
+      "ours_sum_texels": 5180076,
+      "baseline_sum_texels": 9341444,
+      "summed_texel_reduction": 0.4454737404623953,
+      "size_wins": 21,
+      "size_ties": 1,
+      "size_losses": 0,
+      "ours_mean_runtime": 215.61305080454488,
+      "baseline_mean_runtime": 1.9141738590974868,
+      "ours_mean_peak_mib": 264.7111150568182,
+      "baseline_mean_peak_mib": 120.65269886363636
+    },
+    {
+      "dataset": "boxcutter67",
+      "method": "conditioned",
+      "baseline": "xatlas_official",
+      "common_n": 22,
+      "ours_sum_texels": 5180076,
+      "baseline_sum_texels": 8162428,
+      "summed_texel_reduction": 0.3653755965749407,
+      "size_wins": 21,
+      "size_ties": 1,
+      "size_losses": 0,
+      "ours_mean_runtime": 215.61305080454488,
+      "baseline_mean_runtime": 6.781664949992608,
+      "ours_mean_peak_mib": 264.7111150568182,
+      "baseline_mean_peak_mib": 116.48703835227273
+    },
+    {
+      "dataset": "boxcutter67",
+      "method": "standalone",
+      "baseline": "chameleon_reference",
+      "common_n": 22,
+      "ours_sum_texels": 5590156,
+      "baseline_sum_texels": 9341444,
+      "summed_texel_reduction": 0.4015747458315866,
+      "size_wins": 21,
+      "size_ties": 0,
+      "size_losses": 1,
+      "ours_mean_runtime": 102.99878087727235,
+      "baseline_mean_runtime": 1.59611244091436,
+      "ours_mean_peak_mib": 411.90536221590907,
+      "baseline_mean_peak_mib": 120.59321732954545
+    },
+    {
+      "dataset": "boxcutter67",
+      "method": "standalone",
+      "baseline": "fastatlas_official_shader_port",
+      "common_n": 22,
+      "ours_sum_texels": 5590156,
+      "baseline_sum_texels": 9341444,
+      "summed_texel_reduction": 0.4015747458315866,
+      "size_wins": 21,
+      "size_ties": 0,
+      "size_losses": 1,
+      "ours_mean_runtime": 102.99878087727235,
+      "baseline_mean_runtime": 1.9141738590974868,
+      "ours_mean_peak_mib": 411.90536221590907,
+      "baseline_mean_peak_mib": 120.65269886363636
+    },
+    {
+      "dataset": "boxcutter67",
+      "method": "standalone",
+      "baseline": "xatlas_official",
+      "common_n": 22,
+      "ours_sum_texels": 5590156,
+      "baseline_sum_texels": 8162428,
+      "summed_texel_reduction": 0.31513564346295,
+      "size_wins": 21,
+      "size_ties": 0,
+      "size_losses": 1,
+      "ours_mean_runtime": 102.99878087727235,
+      "baseline_mean_runtime": 6.781664949992608,
+      "ours_mean_peak_mib": 411.90536221590907,
+      "baseline_mean_peak_mib": 116.48703835227273
+    },
+    {
+      "dataset": "sketchfab64",
+      "method": "conditioned",
+      "baseline": "chameleon_reference",
+      "common_n": 25,
+      "ours_sum_texels": 13338305,
+      "baseline_sum_texels": 25833956,
+      "summed_texel_reduction": 0.48369096084238894,
+      "size_wins": 24,
+      "size_ties": 1,
+      "size_losses": 0,
+      "ours_mean_runtime": 848.0303347680042,
+      "baseline_mean_runtime": 5.021583180003799,
+      "ours_mean_peak_mib": 456.10375,
+      "baseline_mean_peak_mib": 235.86375
+    },
+    {
+      "dataset": "sketchfab64",
+      "method": "conditioned",
+      "baseline": "fastatlas_official_shader_port",
+      "common_n": 25,
+      "ours_sum_texels": 13338305,
+      "baseline_sum_texels": 25440740,
+      "summed_texel_reduction": 0.47571080872647575,
+      "size_wins": 24,
+      "size_ties": 1,
+      "size_losses": 0,
+      "ours_mean_runtime": 848.0303347680042,
+      "baseline_mean_runtime": 6.756124823999126,
+      "ours_mean_peak_mib": 456.10375,
+      "baseline_mean_peak_mib": 236.32921875
+    },
+    {
+      "dataset": "sketchfab64",
+      "method": "conditioned",
+      "baseline": "xatlas_official",
+      "common_n": 19,
+      "ours_sum_texels": 10888881,
+      "baseline_sum_texels": 12451513,
+      "summed_texel_reduction": 0.12549735923658434,
+      "size_wins": 17,
+      "size_ties": 2,
+      "size_losses": 0,
+      "ours_mean_runtime": 740.2509601947417,
+      "baseline_mean_runtime": 109.90014272105059,
+      "ours_mean_peak_mib": 455.27652138157896,
+      "baseline_mean_peak_mib": 220.01891447368422
+    },
+    {
+      "dataset": "sketchfab64",
+      "method": "standalone",
+      "baseline": "chameleon_reference",
+      "common_n": 25,
+      "ours_sum_texels": 14056853,
+      "baseline_sum_texels": 25833956,
+      "summed_texel_reduction": 0.45587686996137955,
+      "size_wins": 24,
+      "size_ties": 0,
+      "size_losses": 1,
+      "ours_mean_runtime": 2639.259458023999,
+      "baseline_mean_runtime": 5.021583180003799,
+      "ours_mean_peak_mib": 746.21140625,
+      "baseline_mean_peak_mib": 235.86375
+    },
+    {
+      "dataset": "sketchfab64",
+      "method": "standalone",
+      "baseline": "fastatlas_official_shader_port",
+      "common_n": 25,
+      "ours_sum_texels": 14056853,
+      "baseline_sum_texels": 25440740,
+      "summed_texel_reduction": 0.4474668189683162,
+      "size_wins": 24,
+      "size_ties": 0,
+      "size_losses": 1,
+      "ours_mean_runtime": 2639.259458023999,
+      "baseline_mean_runtime": 6.756124823999126,
+      "ours_mean_peak_mib": 746.21140625,
+      "baseline_mean_peak_mib": 236.32921875
+    },
+    {
+      "dataset": "sketchfab64",
+      "method": "standalone",
+      "baseline": "xatlas_official",
+      "common_n": 19,
+      "ours_sum_texels": 11612009,
+      "baseline_sum_texels": 12451513,
+      "summed_texel_reduction": 0.06742184664626705,
+      "size_wins": 15,
+      "size_ties": 0,
+      "size_losses": 4,
+      "ours_mean_runtime": 2974.3409236105263,
+      "baseline_mean_runtime": 109.90014272105059,
+      "ours_mean_peak_mib": 771.8606085526316,
+      "baseline_mean_peak_mib": 220.01891447368422
+    }
+  ],
+  "rank_policy": "User requested numeric best/second regardless of n, with ties; fixed controlled allocations remain unranked. Same presentation policy as prior manuscript.",
+  "units": {
+    "runtime": "seconds, wall-clock",
+    "peak_memory": "MiB",
+    "occupancy_and_texel_ratio": "fractions"
+  },
+  "stretch_reporting": "Tables clamp each per-asset stretch below at1 before averaging; raw record values are retained.",
+  "timing_scope": "Raw input through actual saved RGB8 over the complete method process tree, including intrinsic candidate/quality/validation/search work. SharedAtlas includes all three fast-packer reference constructions and quality bounds. Independent common final QA/reporting is outside method time.",
+  "recorded_construction_scopes": [
+    "",
+    "Complete new raw-input conditional method: initial five native sources, baseline-envelope quality, every intrinsic candidate/search SAE/FLIP, unchanged packing/cutting budgets and feedback, three lazy native-g4 acceptance points and both final-selector backstops, actual selected RGB8; one outer100ms observer plus exact native peaks. Independent common final QA is a separate process.",
+    "algorithm process: load, own-source construction, RGB8 fitting, packing, native validity and selection; includes any quality work required for selection ties",
+    "fresh raw input through actual ordinary RGB8 output; default conditioned includes its original source preflight, all methods include their entire intrinsic construction, search and decision quality; excludes independent common final QA and integrity-report hashing",
+    "fresh raw mesh and albedo loading, native size-only baseline, ordinary RGB8 texture and PNG; common SAE/FLIP excluded",
+    "fresh raw mesh/sourceUV/albedo loading, original xatlas native packing with600s timeout, ordinaryRGB8 construction/PNG; no fit; independent common quality outside",
+    "fresh raw own integer anchors, common uniform density generation/fitting/packing/native validation/selection/actualRGB8; common finalQA and integrity hashing excluded",
+    "fresh raw-input native construction plus ordinary point-sampled RGB8/PNG; common SAE/FLIP excluded",
+    "raw input and preflight, 3 baseline layouts+envelope SAE/FLIP, all generated states and decision quality, packing, repair, cutting, selection and RGB8, including per-candidate previews; excludes only the final common presentation report"
+  ],
+  "missing_cost_policy": "Null is missing, never zero. Six failed texture-size xatlas records retain unavailable costs.",
+  "selection_and_replacement_policy": "Replace exactly22 BoxCutter texture-size Standalone records with fresh b22f1 output/quality/cost; preserve all448 other records and all historical studies. No new costs grafted onto old outputs."
+}

@@ -1,0 +1,1618 @@
+{
+  "schema_version": 1,
+  "benchmark_assets": 47,
+  "mesh_files": 47,
+  "source_texture_files": 25,
+  "raw_assets_included": false,
+  "file_size_source": "local filesystem metadata only; no new raw-content hash scan",
+  "datasets": {
+    "boxcutter67": {
+      "assets": 22,
+      "mesh_bytes": 14582455,
+      "texture_count": 0,
+      "texture_bytes": 0,
+      "total_primary_input_bytes": 14582455
+    },
+    "sketchfab64": {
+      "assets": 25,
+      "mesh_bytes": 35850115,
+      "texture_count": 25,
+      "texture_bytes": 35575590,
+      "total_primary_input_bytes": 71425705
+    }
+  },
+  "source_archives": {
+    "boxcutter67": {
+      "archive_artifact_id": "repo:data/external/boxcutter/BoxCutter_Results.zip",
+      "archive_sha256": "8c355c24f2df66d9b048e80af4e6e49ef4da70a5927ba9e6a5cd6a712e8b4a07",
+      "upstream_full_corpus_assets": 67
+    },
+    "sketchfab64": {
+      "archive_artifact_id": "repo:data/external/knodt_gao_sketchfab64/tog-24-0100-File003.zip",
+      "archive_sha256": "7223737f04a5d2c1e81ba54de38297feb41cac17d5420968a979452a3553cb61",
+      "upstream_full_corpus_assets": 64
+    }
+  },
+  "assets": [
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "autocuts_octo",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Autocuts/octo/input.obj",
+        "sha256": "a7cc31500527abae2f6af239e000b4d15b681c695417375a33b501e3ad8a46fe",
+        "bytes": 256805,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "d_charts_gargoyle",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/D-Charts/gargoyle/input.obj",
+        "sha256": "f5d0da7f0f4624fd87310a616642f17a471eaa3ae6a6d1b80c1223ef70761077",
+        "bytes": 1284625,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "d_charts_horse",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/D-Charts/horse/input.obj",
+        "sha256": "7a5028b8be0b4419049abdb008b76a652f20161006264331a415129c07640abf",
+        "bytes": 1309739,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "dapper_bird",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Dapper/bird/input.obj",
+        "sha256": "be3ec142caa8f80055a71a4a1a65e626df69a4f09b2fb3d23e45cf66c5662ced",
+        "bytes": 12741,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "dapper_duck",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Dapper/duck/input.obj",
+        "sha256": "25333182a630130cfe21c806de897ea075372f3dae8f5660c2c999474294861b",
+        "bytes": 11407,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "dapper_excavator",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Dapper/excavator/input.obj",
+        "sha256": "59afa9ef77852fcde0da17eb96b1fb6fc8e7cca6e72d9b5d6f68d3d735aedce4",
+        "bytes": 3987,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "dapper_jordan",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Dapper/jordan/input.obj",
+        "sha256": "d8083a1e74d6a14b509648ebc3e1dff31b9d52c9dd979b155e653eae3340c363",
+        "bytes": 11786,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "dapper_tower",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Dapper/tower/input.obj",
+        "sha256": "b30f904b1aa30a3e6da5b1e4d1cce463b3614411bd0c53cfc91b0db23551cc22",
+        "bytes": 6722,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "isocharts_gargoyle",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Isocharts/gargoyle/input.obj",
+        "sha256": "d62ffd894b42b2a1604c7035bf956bf3a27bd0e8fa583078bd8c780e3d2df9b5",
+        "bytes": 1234728,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "isocharts_horse",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Isocharts/horse/input.obj",
+        "sha256": "78eb37771c911e0b873a936338ea8805ce3879f16d75ca553a7ad59f8f341c32",
+        "bytes": 1226421,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "scaffolding_dancer2",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Scaffolding/dancer2/input.obj",
+        "sha256": "d3a47cb885b194c6e4313ab10cd675f4c9c9f43937738cdb5dea0e3199efd4fc",
+        "bytes": 1119169,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "scaffolding_fertility",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Scaffolding/fertility/input.obj",
+        "sha256": "257c2df13e5c0669191ee081e40db1f7bd5c7530f763c6c972d66cd2d577e372",
+        "bytes": 1765316,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "scaffolding_fish",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Scaffolding/fish/input.obj",
+        "sha256": "91f4029f4aa3c80d8c0ad066447f776288aefdea004846f34c26394e9381ba7f",
+        "bytes": 822987,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "scaffolding_moai",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Scaffolding/moai/input.obj",
+        "sha256": "c15d83d63954fafa4b6bf8b44a38d5d31048efecb85b38661f1e39b31907a808",
+        "bytes": 1225105,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "scaffolding_rockerarm",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Scaffolding/rockerarm/input.obj",
+        "sha256": "a63df0a5abe0dd075c99f8c37f7b5995a2d21d89afd0ab480a52941a08b684d2",
+        "bytes": 1166401,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "scaffolding_venus",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Scaffolding/venus/input.obj",
+        "sha256": "32953989c96401e6373a051f2a64fffacefcd09a6c51da3f7f6a7782171cf202",
+        "bytes": 75645,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "seamster_bull",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Seamster/bull/input.obj",
+        "sha256": "6940756e757dced974537ee14d4df9593e125394a477ba67c1a22d87ecec06ae",
+        "bytes": 2267717,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "seamster_cat",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Seamster/cat/input.obj",
+        "sha256": "e19cd4c4ed12f6dbeaa0a2c51f3a12bec44256ff93a1bdd59fb280cf919370c2",
+        "bytes": 38931,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "seamster_eight",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Seamster/eight/input.obj",
+        "sha256": "c6ee9cc6cd0482df6ce53428e13632de13114d64a4d384d1a216c84a23f934a5",
+        "bytes": 91172,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "seamster_knot",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Seamster/knot/input.obj",
+        "sha256": "c4d37d3b9a9d427395c18304ac4fe7e314979dff4d58e2f061f85eec1f47d4d3",
+        "bytes": 77993,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "seamster_pig",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Seamster/pig/input.obj",
+        "sha256": "db44927b4ac9002cce4cb9dee7b427c097a95f8e4f8d60bf013f1e87a545621f",
+        "bytes": 215252,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "boxcutter67",
+      "asset_id": "seamster_triceratops",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/boxcutter/prepared/Seamster/triceratops/input.obj",
+        "sha256": "a93f42f8e4291bd3fd134c77425c01b63650429b6c6ec03c147948e856eb111e",
+        "bytes": 357806,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_signal": "analytic object-space RGB diagnostic; no source bitmap"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "abra",
+      "input_resolution": 512,
+      "original_input_texture_texels": 131072,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/abra/input.obj",
+        "sha256": "9b456417c0a4ced9c26edd8567c6eb05e707ded6a61de8ee049fa876b3e08247",
+        "bytes": 494024,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/abra/source_albedo.png",
+        "sha256": "675b86278f19e9871c847c2e5ab7b8c12b4ea52efecf05b09bbf616bb630eaa9",
+        "bytes": 73262,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          512,
+          512
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/abra/abra.obj",
+        "source_obj_sha256": "71a868e1187bed0095108e0511e55cf5ada6c3c222b152272efdbbe08712787d",
+        "prepared_obj_sha256": "9b456417c0a4ced9c26edd8567c6eb05e707ded6a61de8ee049fa876b3e08247",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/abra/Image_0.png",
+        "source_texture_sha256": "12e428bd521cc8249a71d338cddfb89d21404382aaa1afe8ce44142720e0a417",
+        "prepared_texture_sha256": "675b86278f19e9871c847c2e5ab7b8c12b4ea52efecf05b09bbf616bb630eaa9",
+        "vertices": 3061,
+        "texture_coordinates": 3061,
+        "source_polygon_faces": 4790,
+        "faces": 4790,
+        "connected_components": 55,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 512,
+        "source_texture_height": 256,
+        "input_texture_texels": 131072,
+        "virtual_texture_dimension": 512,
+        "virtualized_non_square_texture": true,
+        "uv_scale": [
+          1.0,
+          0.49902152641878667
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/abra/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "chinese_chess",
+      "input_resolution": 2048,
+      "original_input_texture_texels": 4194304,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/chinese_chess/input.obj",
+        "sha256": "a8b81c9bc44d55c830d4843c493a41adb373e8f6c6e7af1561848ba545e03ebe",
+        "bytes": 3080300,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/chinese_chess/source_albedo.png",
+        "sha256": "8cb1bac45e0663e2d7a11c420eea937d5a4dabedbf03a320a236a9d9acf2fc17",
+        "bytes": 5155510,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          2048,
+          2048
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/chinese_chess/chinese_chess.obj",
+        "source_obj_sha256": "a8b81c9bc44d55c830d4843c493a41adb373e8f6c6e7af1561848ba545e03ebe",
+        "prepared_obj_sha256": "a8b81c9bc44d55c830d4843c493a41adb373e8f6c6e7af1561848ba545e03ebe",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/chinese_chess/hp_kd.png",
+        "source_texture_sha256": "8cb1bac45e0663e2d7a11c420eea937d5a4dabedbf03a320a236a9d9acf2fc17",
+        "prepared_texture_sha256": "8cb1bac45e0663e2d7a11c420eea937d5a4dabedbf03a320a236a9d9acf2fc17",
+        "vertices": 19198,
+        "texture_coordinates": 19198,
+        "source_polygon_faces": 29660,
+        "faces": 29660,
+        "connected_components": 368,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 2048,
+        "source_texture_height": 2048,
+        "input_texture_texels": 4194304,
+        "virtual_texture_dimension": 2048,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/chinese_chess/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "chinese_lantern",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/chinese_lantern/input.obj",
+        "sha256": "357888a3282f702f711100019693f15e6da857516f19fa30a33ba756503f20c6",
+        "bytes": 230404,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/chinese_lantern/source_albedo.png",
+        "sha256": "14a4e31262b763a52410a802ced2d1f1242839799952fc60ea525c2bfd3cafc7",
+        "bytes": 959292,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/chinese_lantern/lantern.obj",
+        "source_obj_sha256": "357888a3282f702f711100019693f15e6da857516f19fa30a33ba756503f20c6",
+        "prepared_obj_sha256": "357888a3282f702f711100019693f15e6da857516f19fa30a33ba756503f20c6",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/chinese_lantern/Image_0.png",
+        "source_texture_sha256": "14a4e31262b763a52410a802ced2d1f1242839799952fc60ea525c2bfd3cafc7",
+        "prepared_texture_sha256": "14a4e31262b763a52410a802ced2d1f1242839799952fc60ea525c2bfd3cafc7",
+        "vertices": 1475,
+        "texture_coordinates": 1712,
+        "source_polygon_faces": 2750,
+        "faces": 2750,
+        "connected_components": 6,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/chinese_lantern/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "companion_cube",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/companion_cube/input.obj",
+        "sha256": "628e5282aa0aaae9ee0cb987a901256e9fb337cf593c19eb82325a9484321e00",
+        "bytes": 549971,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/companion_cube/source_albedo.jpg",
+        "sha256": "b151d4e1dda9407ba5163d8ce14a5c6f29fde6ab543c37a20ad83393a1498086",
+        "bytes": 301835,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/companion_cube/companion_cube.obj",
+        "source_obj_sha256": "628e5282aa0aaae9ee0cb987a901256e9fb337cf593c19eb82325a9484321e00",
+        "prepared_obj_sha256": "628e5282aa0aaae9ee0cb987a901256e9fb337cf593c19eb82325a9484321e00",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/companion_cube/Image_0.jpg",
+        "source_texture_sha256": "b151d4e1dda9407ba5163d8ce14a5c6f29fde6ab543c37a20ad83393a1498086",
+        "prepared_texture_sha256": "b151d4e1dda9407ba5163d8ce14a5c6f29fde6ab543c37a20ad83393a1498086",
+        "vertices": 3242,
+        "texture_coordinates": 5432,
+        "source_polygon_faces": 5828,
+        "faces": 5828,
+        "connected_components": 27,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/companion_cube/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "cooking_pot",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/cooking_pot/input.obj",
+        "sha256": "6df82616377748a87ac964bfe63b919643a31107b0f00d2b2bd849a1b5ea007e",
+        "bytes": 1528917,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/cooking_pot/source_albedo.png",
+        "sha256": "6c5932be97dc2d0da17e3ca8eb97ace5646830a2b3e6dbd7bd62546d553cde41",
+        "bytes": 1349782,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/cooking_pot/cooking_pot.obj",
+        "source_obj_sha256": "6df82616377748a87ac964bfe63b919643a31107b0f00d2b2bd849a1b5ea007e",
+        "prepared_obj_sha256": "6df82616377748a87ac964bfe63b919643a31107b0f00d2b2bd849a1b5ea007e",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/cooking_pot/Image_0.png",
+        "source_texture_sha256": "6c5932be97dc2d0da17e3ca8eb97ace5646830a2b3e6dbd7bd62546d553cde41",
+        "prepared_texture_sha256": "6c5932be97dc2d0da17e3ca8eb97ace5646830a2b3e6dbd7bd62546d553cde41",
+        "vertices": 8582,
+        "texture_coordinates": 13441,
+        "source_polygon_faces": 16571,
+        "faces": 16571,
+        "connected_components": 62,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/cooking_pot/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "ekans",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/ekans/input.obj",
+        "sha256": "18d7eb6934cc0e566d41c4bd7b29a84d531484b232942ee8b694cb0131bc7c94",
+        "bytes": 284374,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/ekans/source_albedo.png",
+        "sha256": "38d3f7ba55859539c9582b32a657f6db5fbfbbcb0fc3237c56f0ce88ab0d72e3",
+        "bytes": 1033388,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/ekans/ekans.obj",
+        "source_obj_sha256": "18d7eb6934cc0e566d41c4bd7b29a84d531484b232942ee8b694cb0131bc7c94",
+        "prepared_obj_sha256": "18d7eb6934cc0e566d41c4bd7b29a84d531484b232942ee8b694cb0131bc7c94",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/ekans/Image_0.png",
+        "source_texture_sha256": "38d3f7ba55859539c9582b32a657f6db5fbfbbcb0fc3237c56f0ce88ab0d72e3",
+        "prepared_texture_sha256": "38d3f7ba55859539c9582b32a657f6db5fbfbbcb0fc3237c56f0ce88ab0d72e3",
+        "vertices": 1734,
+        "texture_coordinates": 2013,
+        "source_polygon_faces": 3348,
+        "faces": 3348,
+        "connected_components": 8,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/ekans/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "gameboy_pokemon",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/gameboy_pokemon/input.obj",
+        "sha256": "e399e34beb17b34f45fdac05c2db9d80cedb9d860b5acbcb2c4ea45cf1b2f113",
+        "bytes": 117655,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/gameboy_pokemon/source_albedo.png",
+        "sha256": "32e1ccf7983fa0c4ebcedb5deea958419ada2c3a746bb887a11b0328c14730fa",
+        "bytes": 772932,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/gameboy_pokemon/gameboy_pokemon.obj",
+        "source_obj_sha256": "86f8019bae9dd7c7707395877339f680f2ec67a3418f39009043feb6b142eb89",
+        "prepared_obj_sha256": "e399e34beb17b34f45fdac05c2db9d80cedb9d860b5acbcb2c4ea45cf1b2f113",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/gameboy_pokemon/albedo.png",
+        "source_texture_sha256": "32e1ccf7983fa0c4ebcedb5deea958419ada2c3a746bb887a11b0328c14730fa",
+        "prepared_texture_sha256": "32e1ccf7983fa0c4ebcedb5deea958419ada2c3a746bb887a11b0328c14730fa",
+        "vertices": 798,
+        "texture_coordinates": 1183,
+        "source_polygon_faces": 762,
+        "faces": 1514,
+        "connected_components": 4,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/gameboy_pokemon/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "garlic",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/garlic/input.obj",
+        "sha256": "1639a59375a7db42083b6944a31da0e172185681b80c0c5fc3a1797b6520de67",
+        "bytes": 157902,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/garlic/source_albedo.jpg",
+        "sha256": "725fc77b4ccc4b891ab9c22ab2db84ab1a1208381d2c29e92e84758887a0f0e3",
+        "bytes": 507117,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/garlic/garlic.obj",
+        "source_obj_sha256": "1639a59375a7db42083b6944a31da0e172185681b80c0c5fc3a1797b6520de67",
+        "prepared_obj_sha256": "1639a59375a7db42083b6944a31da0e172185681b80c0c5fc3a1797b6520de67",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/garlic/Image_0.jpg",
+        "source_texture_sha256": "725fc77b4ccc4b891ab9c22ab2db84ab1a1208381d2c29e92e84758887a0f0e3",
+        "prepared_texture_sha256": "725fc77b4ccc4b891ab9c22ab2db84ab1a1208381d2c29e92e84758887a0f0e3",
+        "vertices": 1026,
+        "texture_coordinates": 1119,
+        "source_polygon_faces": 2048,
+        "faces": 2048,
+        "connected_components": 1,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/garlic/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "hydria",
+      "input_resolution": 2048,
+      "original_input_texture_texels": 4194304,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/hydria/input.obj",
+        "sha256": "fc6b9507eea5ea36b4fdfea0915b28e1dedc208b68b5af9b2facadfd7c965296",
+        "bytes": 5693079,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/hydria/source_albedo.jpg",
+        "sha256": "ff25cb6343e674773bb225f4b717d361523f2a134e5106194ef4280645add4eb",
+        "bytes": 3345013,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          2048,
+          2048
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/hydria/hydria.obj",
+        "source_obj_sha256": "6964cece74e795743cd27b3c49b4080510a39c12617b23de0d1879045cbe6518",
+        "prepared_obj_sha256": "fc6b9507eea5ea36b4fdfea0915b28e1dedc208b68b5af9b2facadfd7c965296",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/hydria/KGZ_5919_Waza_typu_hydria_4K.jpg",
+        "source_texture_sha256": "ff25cb6343e674773bb225f4b717d361523f2a134e5106194ef4280645add4eb",
+        "prepared_texture_sha256": "ff25cb6343e674773bb225f4b717d361523f2a134e5106194ef4280645add4eb",
+        "vertices": 29993,
+        "texture_coordinates": 31188,
+        "source_polygon_faces": 60002,
+        "faces": 60002,
+        "connected_components": 1,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 2048,
+        "source_texture_height": 2048,
+        "input_texture_texels": 4194304,
+        "virtual_texture_dimension": 2048,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/hydria/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "jar_with_dragon",
+      "input_resolution": 2048,
+      "original_input_texture_texels": 4194304,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/jar_with_dragon/input.obj",
+        "sha256": "3d6031a86de16ed7d46b67bc36595f2c31a6f15240d9416578f4a5107698676c",
+        "bytes": 1796824,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/jar_with_dragon/source_albedo.png",
+        "sha256": "57c6dd9f74fe3822b6735ad10b607b174199cca6c6d7f597a76379d02fadc64b",
+        "bytes": 4558484,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          2048,
+          2048
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/jar_with_dragon/jar-with-dragon.obj",
+        "source_obj_sha256": "3d6031a86de16ed7d46b67bc36595f2c31a6f15240d9416578f4a5107698676c",
+        "prepared_obj_sha256": "3d6031a86de16ed7d46b67bc36595f2c31a6f15240d9416578f4a5107698676c",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/jar_with_dragon/hp_kd.png",
+        "source_texture_sha256": "57c6dd9f74fe3822b6735ad10b607b174199cca6c6d7f597a76379d02fadc64b",
+        "prepared_texture_sha256": "57c6dd9f74fe3822b6735ad10b607b174199cca6c6d7f597a76379d02fadc64b",
+        "vertices": 10206,
+        "texture_coordinates": 11384,
+        "source_polygon_faces": 20408,
+        "faces": 20408,
+        "connected_components": 1,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 2048,
+        "source_texture_height": 2048,
+        "input_texture_texels": 4194304,
+        "virtual_texture_dimension": 2048,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/jar_with_dragon/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "jupiter",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 524288,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/jupiter/input.obj",
+        "sha256": "928ffa8a17013d936da8c9139ddee1e7f0e29a66be6c0707369443986ab1d00b",
+        "bytes": 364628,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/jupiter/source_albedo.png",
+        "sha256": "af1d95c0de8f58d9c09516659cfda25f2a206bade155e8f195e84e7be065400f",
+        "bytes": 928988,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/jupiter/jupiter.obj",
+        "source_obj_sha256": "343c19526d96ef68bccc4f5f1383a3b149683f5d7f541a2f8e97de79cd21757f",
+        "prepared_obj_sha256": "928ffa8a17013d936da8c9139ddee1e7f0e29a66be6c0707369443986ab1d00b",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/jupiter/Image_0.jpg",
+        "source_texture_sha256": "63761d938596f6852dce4e2e20b966a12b0830fa3e2c3a7b6aa3ca00347d9577",
+        "prepared_texture_sha256": "af1d95c0de8f58d9c09516659cfda25f2a206bade155e8f195e84e7be065400f",
+        "vertices": 2048,
+        "texture_coordinates": 2048,
+        "source_polygon_faces": 3968,
+        "faces": 3968,
+        "connected_components": 1,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 512,
+        "input_texture_texels": 524288,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": true,
+        "uv_scale": [
+          1.0,
+          0.4995112414467253
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/jupiter/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "lemon",
+      "input_resolution": 512,
+      "original_input_texture_texels": 262144,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/lemon/input.obj",
+        "sha256": "988de4d47f8f3f5be185f06d859d13ef9a36fdd0561a60942a9282afaaaa4139",
+        "bytes": 65738,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/lemon/source_albedo.png",
+        "sha256": "5c066b8c17f4e554153768e5f8cfc3651157a84fe2122c2b7e1a50eaf6561c4d",
+        "bytes": 240366,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          512,
+          512
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/lemon/lemon.obj",
+        "source_obj_sha256": "988de4d47f8f3f5be185f06d859d13ef9a36fdd0561a60942a9282afaaaa4139",
+        "prepared_obj_sha256": "988de4d47f8f3f5be185f06d859d13ef9a36fdd0561a60942a9282afaaaa4139",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/lemon/hp_kd.png",
+        "source_texture_sha256": "5c066b8c17f4e554153768e5f8cfc3651157a84fe2122c2b7e1a50eaf6561c4d",
+        "prepared_texture_sha256": "5c066b8c17f4e554153768e5f8cfc3651157a84fe2122c2b7e1a50eaf6561c4d",
+        "vertices": 521,
+        "texture_coordinates": 521,
+        "source_polygon_faces": 723,
+        "faces": 723,
+        "connected_components": 19,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 512,
+        "source_texture_height": 512,
+        "input_texture_texels": 262144,
+        "virtual_texture_dimension": 512,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/lemon/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "majora_mask",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/majora_mask/input.obj",
+        "sha256": "afd75f4d8a8b37c58e96a7b692c699a19e7b441bbd76ee6d8e39d9f3ffedbb22",
+        "bytes": 1154100,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/majora_mask/source_albedo.png",
+        "sha256": "7877194799acfc7a062ceb8108ca066495986f0ca476d488a6bf34ae9014ba11",
+        "bytes": 1082060,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/majora_mask/majora_mask.obj",
+        "source_obj_sha256": "afd75f4d8a8b37c58e96a7b692c699a19e7b441bbd76ee6d8e39d9f3ffedbb22",
+        "prepared_obj_sha256": "afd75f4d8a8b37c58e96a7b692c699a19e7b441bbd76ee6d8e39d9f3ffedbb22",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/majora_mask/Image_0.png",
+        "source_texture_sha256": "7877194799acfc7a062ceb8108ca066495986f0ca476d488a6bf34ae9014ba11",
+        "prepared_texture_sha256": "7877194799acfc7a062ceb8108ca066495986f0ca476d488a6bf34ae9014ba11",
+        "vertices": 6846,
+        "texture_coordinates": 7599,
+        "source_polygon_faces": 13616,
+        "faces": 13616,
+        "connected_components": 16,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/majora_mask/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "mimikyu",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/mimikyu/input.obj",
+        "sha256": "7b7366923dbdca6489516e3adf66ab02e7e3e39ace9d81ba19f4b0e735c703f6",
+        "bytes": 984750,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/mimikyu/source_albedo.png",
+        "sha256": "de30110d6332255cb0ae112c47ddf761827f0c110894d784b1925c71158b837e",
+        "bytes": 550654,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/mimikyu/mimikyu.obj",
+        "source_obj_sha256": "7b7366923dbdca6489516e3adf66ab02e7e3e39ace9d81ba19f4b0e735c703f6",
+        "prepared_obj_sha256": "7b7366923dbdca6489516e3adf66ab02e7e3e39ace9d81ba19f4b0e735c703f6",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/mimikyu/Image_0.png",
+        "source_texture_sha256": "de30110d6332255cb0ae112c47ddf761827f0c110894d784b1925c71158b837e",
+        "prepared_texture_sha256": "de30110d6332255cb0ae112c47ddf761827f0c110894d784b1925c71158b837e",
+        "vertices": 5762,
+        "texture_coordinates": 6138,
+        "source_polygon_faces": 11424,
+        "faces": 11424,
+        "connected_components": 7,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/mimikyu/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "patch_of_heaven",
+      "input_resolution": 2048,
+      "original_input_texture_texels": 4194304,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/patch_of_heaven/input.obj",
+        "sha256": "ec2bedbdccfba97f423e80204531abe6e9ebebed4ef4e78d598c075875d63d47",
+        "bytes": 1003896,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/patch_of_heaven/source_albedo.png",
+        "sha256": "bdf3589f27ace06386211a4bad0c588c60705e3aec6eca9e6f1041cd927173d2",
+        "bytes": 7878397,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          2048,
+          2048
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/patch_of_heaven/patch_of_heaven.obj",
+        "source_obj_sha256": "ec2bedbdccfba97f423e80204531abe6e9ebebed4ef4e78d598c075875d63d47",
+        "prepared_obj_sha256": "ec2bedbdccfba97f423e80204531abe6e9ebebed4ef4e78d598c075875d63d47",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/patch_of_heaven/hp_kd.png",
+        "source_texture_sha256": "bdf3589f27ace06386211a4bad0c588c60705e3aec6eca9e6f1041cd927173d2",
+        "prepared_texture_sha256": "bdf3589f27ace06386211a4bad0c588c60705e3aec6eca9e6f1041cd927173d2",
+        "vertices": 5436,
+        "texture_coordinates": 8308,
+        "source_polygon_faces": 9396,
+        "faces": 9396,
+        "connected_components": 159,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 2048,
+        "source_texture_height": 2048,
+        "input_texture_texels": 4194304,
+        "virtual_texture_dimension": 2048,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/patch_of_heaven/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "portal_gun",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/portal_gun/input.obj",
+        "sha256": "b5f594f6d75269c193f3af21e68b94bfd8519fa44d3b7c3cd4a1a05152970e62",
+        "bytes": 1618318,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/portal_gun/source_albedo.png",
+        "sha256": "05a86dbac6a9ee6f16aa6e5cbba5a446e85688d7e07d8f448a207fb25a2cc6da",
+        "bytes": 882340,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/portal_gun/portal_gun.obj",
+        "source_obj_sha256": "b5f594f6d75269c193f3af21e68b94bfd8519fa44d3b7c3cd4a1a05152970e62",
+        "prepared_obj_sha256": "b5f594f6d75269c193f3af21e68b94bfd8519fa44d3b7c3cd4a1a05152970e62",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/portal_gun/Image_0.png",
+        "source_texture_sha256": "05a86dbac6a9ee6f16aa6e5cbba5a446e85688d7e07d8f448a207fb25a2cc6da",
+        "prepared_texture_sha256": "05a86dbac6a9ee6f16aa6e5cbba5a446e85688d7e07d8f448a207fb25a2cc6da",
+        "vertices": 9086,
+        "texture_coordinates": 12983,
+        "source_polygon_faces": 17601,
+        "faces": 17601,
+        "connected_components": 64,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/portal_gun/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "saw_bidenhander_sword",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/saw_bidenhander_sword/input.obj",
+        "sha256": "bfa2e9d904fea85374ecf0b29ee9b2b2b2f196159021744cd2c6895e83b7c69d",
+        "bytes": 479773,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/saw_bidenhander_sword/source_albedo.jpg",
+        "sha256": "5c6d7ae821835272751c7804a97da8a058a5c675646193af619d416dba32cabc",
+        "bytes": 452188,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/saw_bidenhander_sword/saw_bidenhander.obj",
+        "source_obj_sha256": "bfa2e9d904fea85374ecf0b29ee9b2b2b2f196159021744cd2c6895e83b7c69d",
+        "prepared_obj_sha256": "bfa2e9d904fea85374ecf0b29ee9b2b2b2f196159021744cd2c6895e83b7c69d",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/saw_bidenhander_sword/Image_0.jpg",
+        "source_texture_sha256": "5c6d7ae821835272751c7804a97da8a058a5c675646193af619d416dba32cabc",
+        "prepared_texture_sha256": "5c6d7ae821835272751c7804a97da8a058a5c675646193af619d416dba32cabc",
+        "vertices": 3130,
+        "texture_coordinates": 3999,
+        "source_polygon_faces": 6002,
+        "faces": 6002,
+        "connected_components": 24,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/saw_bidenhander_sword/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "shiba_inu",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/shiba_inu/input.obj",
+        "sha256": "a33767fca4d8154a80a479ed853bb0efb629a3d8b9c0037f6b5804606cd562a2",
+        "bytes": 374017,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/shiba_inu/source_albedo.png",
+        "sha256": "4b40721ea980c3f944f5ba14d51a5e2d05758ad8b82223bdab752bf38b12d6ad",
+        "bytes": 600820,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/shiba_inu/shiba.obj",
+        "source_obj_sha256": "a33767fca4d8154a80a479ed853bb0efb629a3d8b9c0037f6b5804606cd562a2",
+        "prepared_obj_sha256": "a33767fca4d8154a80a479ed853bb0efb629a3d8b9c0037f6b5804606cd562a2",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/shiba_inu/Image_0.png",
+        "source_texture_sha256": "4b40721ea980c3f944f5ba14d51a5e2d05758ad8b82223bdab752bf38b12d6ad",
+        "prepared_texture_sha256": "4b40721ea980c3f944f5ba14d51a5e2d05758ad8b82223bdab752bf38b12d6ad",
+        "vertices": 2547,
+        "texture_coordinates": 2547,
+        "source_polygon_faces": 4316,
+        "faces": 4316,
+        "connected_components": 15,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/shiba_inu/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "sofa",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sofa/input.obj",
+        "sha256": "96111f61703560261f282b4bce40a61e4fd28ca8f4c09131793252f42b771706",
+        "bytes": 217460,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sofa/source_albedo.jpg",
+        "sha256": "526b75fb0d6f070a89959cc6bef7c96b9d854cc56a8e1494a2df18f5ff32f758",
+        "bytes": 392814,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/sofa/sofa.obj",
+        "source_obj_sha256": "96111f61703560261f282b4bce40a61e4fd28ca8f4c09131793252f42b771706",
+        "prepared_obj_sha256": "96111f61703560261f282b4bce40a61e4fd28ca8f4c09131793252f42b771706",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/sofa/Image_0.jpg",
+        "source_texture_sha256": "526b75fb0d6f070a89959cc6bef7c96b9d854cc56a8e1494a2df18f5ff32f758",
+        "prepared_texture_sha256": "526b75fb0d6f070a89959cc6bef7c96b9d854cc56a8e1494a2df18f5ff32f758",
+        "vertices": 1397,
+        "texture_coordinates": 1553,
+        "source_polygon_faces": 2734,
+        "faces": 2734,
+        "connected_components": 5,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sofa/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "space_maintenance_robot",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/space_maintenance_robot/input.obj",
+        "sha256": "62475e6d822f8d0138c447a7eb7ce629b5809d787ddb12da71b79e3b46457246",
+        "bytes": 4923363,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/space_maintenance_robot/source_albedo.jpg",
+        "sha256": "9fa8093d498841461b01c2925927594ebbfd10be0cd5a61524a01491f9128b2f",
+        "bytes": 460835,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/space_maintenance_robot/space_robot.obj",
+        "source_obj_sha256": "62475e6d822f8d0138c447a7eb7ce629b5809d787ddb12da71b79e3b46457246",
+        "prepared_obj_sha256": "62475e6d822f8d0138c447a7eb7ce629b5809d787ddb12da71b79e3b46457246",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/space_maintenance_robot/Image_0.jpg",
+        "source_texture_sha256": "9fa8093d498841461b01c2925927594ebbfd10be0cd5a61524a01491f9128b2f",
+        "prepared_texture_sha256": "9fa8093d498841461b01c2925927594ebbfd10be0cd5a61524a01491f9128b2f",
+        "vertices": 26994,
+        "texture_coordinates": 28358,
+        "source_polygon_faces": 53904,
+        "faces": 53904,
+        "connected_components": 21,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/space_maintenance_robot/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "sudowoodo",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sudowoodo/input.obj",
+        "sha256": "5eb51efcd5886e7a517ce3de19572b0fc77ed82330867d11c20928ea133d6582",
+        "bytes": 1235513,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sudowoodo/source_albedo.png",
+        "sha256": "0f62e52eb7261673e555e626b07f75ac5c715fc6fa16c20d7e0609ac32d0d353",
+        "bytes": 337633,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/sudowoodo/sudowoodo.obj",
+        "source_obj_sha256": "5eb51efcd5886e7a517ce3de19572b0fc77ed82330867d11c20928ea133d6582",
+        "prepared_obj_sha256": "5eb51efcd5886e7a517ce3de19572b0fc77ed82330867d11c20928ea133d6582",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/sudowoodo/Image_0.png",
+        "source_texture_sha256": "0f62e52eb7261673e555e626b07f75ac5c715fc6fa16c20d7e0609ac32d0d353",
+        "prepared_texture_sha256": "0f62e52eb7261673e555e626b07f75ac5c715fc6fa16c20d7e0609ac32d0d353",
+        "vertices": 7366,
+        "texture_coordinates": 8385,
+        "source_polygon_faces": 14576,
+        "faces": 14576,
+        "connected_components": 15,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sudowoodo/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "sword-test",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sword-test/input.obj",
+        "sha256": "5d8dcab88551cead5ffc3b96309e3380780b8bed3e579a358839b58af463c39d",
+        "bytes": 4802683,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sword-test/source_albedo.png",
+        "sha256": "4a290b1ca0235beac1b45fd3c7742ad0f359abb573342215e65a1082631b544a",
+        "bytes": 867367,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/sword-test/low-sword.obj",
+        "source_obj_sha256": "1a16a93f9dcbe84a54f9af165e8e5a4722a5d3578e0daae0bf843cc397b5f547",
+        "prepared_obj_sha256": "5d8dcab88551cead5ffc3b96309e3380780b8bed3e579a358839b58af463c39d",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/sword-test/kd.png",
+        "source_texture_sha256": "4a290b1ca0235beac1b45fd3c7742ad0f359abb573342215e65a1082631b544a",
+        "prepared_texture_sha256": "4a290b1ca0235beac1b45fd3c7742ad0f359abb573342215e65a1082631b544a",
+        "vertices": 26296,
+        "texture_coordinates": 27226,
+        "source_polygon_faces": 26294,
+        "faces": 52588,
+        "connected_components": 1,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/sword-test/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "torii",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/torii/input.obj",
+        "sha256": "397fdb1afe2d89a2863a5be5a1a76caae798fd9b74bdef750133807067da3fcc",
+        "bytes": 1511925,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/torii/source_albedo.png",
+        "sha256": "4d75ec10efda458428d952e08b39e0c3ac72b817bcfd19202fe454be393f502d",
+        "bytes": 1847127,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/torii/torii.obj",
+        "source_obj_sha256": "397fdb1afe2d89a2863a5be5a1a76caae798fd9b74bdef750133807067da3fcc",
+        "prepared_obj_sha256": "397fdb1afe2d89a2863a5be5a1a76caae798fd9b74bdef750133807067da3fcc",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/torii/Image_0.png",
+        "source_texture_sha256": "4d75ec10efda458428d952e08b39e0c3ac72b817bcfd19202fe454be393f502d",
+        "prepared_texture_sha256": "4d75ec10efda458428d952e08b39e0c3ac72b817bcfd19202fe454be393f502d",
+        "vertices": 9043,
+        "texture_coordinates": 12245,
+        "source_polygon_faces": 15564,
+        "faces": 15564,
+        "connected_components": 221,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/torii/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "wood_stick",
+      "input_resolution": 1024,
+      "original_input_texture_texels": 1048576,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/wood_stick/input.obj",
+        "sha256": "28aefa908c04d77bee3f307ff24b0d94e97b3322bf8314f3eac3d63191c241ab",
+        "bytes": 2947425,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/wood_stick/source_albedo.jpg",
+        "sha256": "cf083ab613b46a92e2da01712afbc8f8906af31013c06a5b1423af84b37965f9",
+        "bytes": 988766,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          1024,
+          1024
+        ],
+        "image_format": "JPEG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/wood_stick/wood_stick_02.obj",
+        "source_obj_sha256": "28aefa908c04d77bee3f307ff24b0d94e97b3322bf8314f3eac3d63191c241ab",
+        "prepared_obj_sha256": "28aefa908c04d77bee3f307ff24b0d94e97b3322bf8314f3eac3d63191c241ab",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/wood_stick/Image_0.jpg",
+        "source_texture_sha256": "cf083ab613b46a92e2da01712afbc8f8906af31013c06a5b1423af84b37965f9",
+        "prepared_texture_sha256": "cf083ab613b46a92e2da01712afbc8f8906af31013c06a5b1423af84b37965f9",
+        "vertices": 18590,
+        "texture_coordinates": 18590,
+        "source_polygon_faces": 29988,
+        "faces": 29988,
+        "connected_components": 250,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 1024,
+        "source_texture_height": 1024,
+        "input_texture_texels": 1048576,
+        "virtual_texture_dimension": 1024,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/wood_stick/metadata.json"
+    },
+    {
+      "dataset": "sketchfab64",
+      "asset_id": "zaku",
+      "input_resolution": 512,
+      "original_input_texture_texels": 262144,
+      "raw_asset_bundled": false,
+      "redistribution_status": "not cleared by local asset-license evidence",
+      "mesh": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/zaku/input.obj",
+        "sha256": "9c0bc24bf0e827e878549c7e5776714a8f736924475b673ea3b31532847b8c50",
+        "bytes": 233076,
+        "hash_source": "existing audited report; not rehashed during packaging"
+      },
+      "source_texture": {
+        "artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/zaku/source_albedo.png",
+        "sha256": "5df886e0f0e73ea2f92332772f7bb9234c83c038dad46035e07d1a47a976476a",
+        "bytes": 8620,
+        "hash_source": "existing audited report; not rehashed during packaging",
+        "prepared_dimensions_px": [
+          512,
+          512
+        ],
+        "image_format": "PNG"
+      },
+      "preparation_metadata": {
+        "source_obj": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/zaku/zaku.obj",
+        "source_obj_sha256": "4375d204142aa75dc4b90922e24e024ed665a32bf8880471bab9a244ad119262",
+        "prepared_obj_sha256": "9c0bc24bf0e827e878549c7e5776714a8f736924475b673ea3b31532847b8c50",
+        "source_texture": "repo:data/external/knodt_gao_sketchfab64/official_raw/sketchfab_dataset/zaku/stiched_texture.png",
+        "source_texture_sha256": "5df886e0f0e73ea2f92332772f7bb9234c83c038dad46035e07d1a47a976476a",
+        "prepared_texture_sha256": "5df886e0f0e73ea2f92332772f7bb9234c83c038dad46035e07d1a47a976476a",
+        "vertices": 823,
+        "texture_coordinates": 2850,
+        "source_polygon_faces": 726,
+        "faces": 1398,
+        "connected_components": 44,
+        "triangulated": true,
+        "has_complete_uvs": true,
+        "source_texture_width": 512,
+        "source_texture_height": 512,
+        "input_texture_texels": 262144,
+        "virtual_texture_dimension": 512,
+        "virtualized_non_square_texture": false,
+        "uv_scale": [
+          1.0,
+          1.0
+        ]
+      },
+      "preparation_metadata_artifact_id": "repo:data/external/knodt_gao_sketchfab64/prepared/zaku/metadata.json"
+    }
+  ]
+}

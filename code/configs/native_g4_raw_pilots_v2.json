@@ -1,0 +1,31 @@
+{
+  "version": "raw-conditioned-native-g4-two-pilots-v2",
+  "output_root": "build/experiments/guarded_native_g4_pilot_v2",
+  "worker_root": "build/g4p2",
+  "source_raw_protocol": "build/experiments/guarded47d",
+  "source_D_frozen_manifest_sha256": "8a9bd67670898584762c803bb543f43b58ecca0c868a3a301555cf19f6ffabce",
+  "assets": [
+    {"source_index": 22, "asset_id": "abra", "dataset": "sketchfab64"},
+    {"source_index": 38, "asset_id": "saw_bidenhander_sword", "dataset": "sketchfab64"}
+  ],
+  "outer_workers": 2,
+  "blas_threads_per_worker": 2,
+  "sample_interval_seconds": 0.1,
+  "mode": "texture-size",
+  "scheduling_policy": "Both fresh measured algorithms finish and freeze before any serial fresh common QA begins",
+  "quality_reporting": {
+    "sae_samples": 200000,
+    "render_size": 512,
+    "pixels_per_degree": 67.0,
+    "padding": 2,
+    "comparison_absolute_tolerance": 1e-8,
+    "comparison_relative_tolerance": 1e-9
+  },
+  "corner_tolerance_px": 1e-7,
+  "global_overlap_normalized_uv_area_epsilon": 1e-12,
+  "construction_scope": "Complete new raw-input conditional method: initial five native sources, baseline-envelope quality, every intrinsic candidate/search SAE/FLIP, unchanged packing/cutting budgets and feedback, three lazy native-g4 acceptance points and both final-selector backstops, actual selected RGB8; one outer100ms observer plus exact native peaks. Independent common final QA is a separate process.",
+  "candidate_and_quality_budget_policy": "Inherit the exact per-asset guarded47d raw protocol/search knobs/native prefixes; no new proposal, phase, scale, rotation, order or tolerance, and no old selected UV/quality/transform as input.",
+  "new_output_policy": "New selected quality/storage and full costs form one new pilot batch; never assign these costs to old D outputs. All failures and complete attempt costs remain explicit.",
+  "full_cohort_expansion": false,
+  "launch_policy": "Code/config review, later explicit prepare/freeze review and root-signed CPU-release authorization are required; no automatic launch or full47 continuation."
+}

@@ -1,0 +1,66 @@
+{
+  "version": "sketchfab-independent-uniform-cpu-exact-accelerated-v1",
+  "dataset_id": "sketchfab64",
+  "output_root": "build/experiments/s25a",
+  "acceleration": {
+    "algorithm": "greedy-row-minimum-exact-v1",
+    "progress_piece_interval": 32,
+    "progress_min_interval_seconds": 2.0,
+    "search_budget_unchanged": true,
+    "full_correlation_unchanged": true
+  },
+  "fixed_input": "build/experiments/standalone_corpora_v1/sketchfab64/fixed_1024/dataset_results.json",
+  "cohort_definition": "configs/standalone_corpora_v1.json",
+  "workers": 2,
+  "blas_threads_per_worker": 2,
+  "sample_interval_seconds": 0.1,
+  "external_baseline_inputs": [],
+  "own_anchor_quality_constraints": false,
+  "repeat_or_merge_operations": false,
+  "maximum_l2": 1.55,
+  "maximum_linf": 3.0,
+  "source_density_cap": 1.0,
+  "stretch_tolerance": 0.00005,
+  "sae_hard_limit": null,
+  "flip_hard_limit": null,
+  "maximum_dimension": 2048,
+  "gutter_px": 4,
+  "density_target_stretch": 1.5,
+  "density_grid": 64,
+  "density_extra_intervals": [0, 2],
+  "density_phase": [0.0, 0.0],
+  "maximum_source_geometries": 2,
+  "source_selection": "distinct valid geometry ordered by covered pixels, output texels, candidate ID and geometry SHA; no quality envelope",
+  "output_selection": "minimum actual texels, then SAE, FLIP and candidate ID; the existing BoxCutter independent selection rule",
+  "solver": {
+    "padding": 2,
+    "samples_per_axis": 2,
+    "maximum_iterations": 48,
+    "relative_tolerance": 0.00001,
+    "regularization": 0.000001,
+    "quantization_passes": 2,
+    "training_domain": "quadrature",
+    "training_samples": 1500000,
+    "training_seed": 20261029,
+    "generic_view_weight": 0.0,
+    "generic_view_size": 128
+  },
+  "packing": {
+    "tile_sizes_px": [128, 256],
+    "maximum_orders": 8,
+    "maximum_candidates": 2,
+    "maximum_carved_pieces": 1024,
+    "allow_quarter_turns": true,
+    "placement_beam_width": 1,
+    "placement_branching": 2,
+    "packing_workers": 2
+  },
+  "evaluation": {
+    "sae_samples": 200000,
+    "render_size": 512,
+    "pixels_per_degree": 67.0,
+    "padding": 2
+  }
+}
+
+

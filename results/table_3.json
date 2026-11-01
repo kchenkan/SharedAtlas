@@ -1,0 +1,528 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "release": "published-results-20261101",
+    "source_report_artifact_id": "repo:build/experiments/paper_table2_fresh_box_20261101_v1/results.json",
+    "source_report_sha256": "35ec41aeef883c410f08d2580620c1730f03d919996c2c80e632c400ca113521",
+    "manuscript_artifact_id": "repo:paper/main.tex",
+    "manuscript_sha256": "51b6c2d07c7f97b1e47c3b1ed5895d3fbacd016ffa58d9445945e6acbf9988da",
+    "path_policy": "repo: identifiers are provenance IDs in the study workspace, not bundled files",
+    "method_runs_performed_by_export": 0,
+    "scope": "Published 470-record report, fresh BoxCutter Standalone22, unchanged Sketchfab25 and current historical Table3; no unpublished follow-up ablation"
+  },
+  "table": 3,
+  "mode": "texture-size",
+  "method_display_names": {
+    "chameleon_reference": "Chameleon",
+    "fastatlas_official_shader_port": "FastAtlas",
+    "xatlas_official": "xatlas",
+    "conditioned": "SharedAtlas",
+    "standalone": "Standalone SharedAtlas",
+    "core": "Core (uniform scale)",
+    "adaptive": "+ Adaptive",
+    "full": "Full SharedAtlas"
+  },
+  "groups": {
+    "boxcutter67": {
+      "common_valid_n": 22,
+      "asset_ids": [
+        "autocuts_octo",
+        "d_charts_gargoyle",
+        "d_charts_horse",
+        "dapper_bird",
+        "dapper_duck",
+        "dapper_excavator",
+        "dapper_jordan",
+        "dapper_tower",
+        "isocharts_gargoyle",
+        "isocharts_horse",
+        "scaffolding_dancer2",
+        "scaffolding_fertility",
+        "scaffolding_fish",
+        "scaffolding_moai",
+        "scaffolding_rockerarm",
+        "scaffolding_venus",
+        "seamster_bull",
+        "seamster_cat",
+        "seamster_eight",
+        "seamster_knot",
+        "seamster_pig",
+        "seamster_triceratops"
+      ],
+      "excluded_from_historical_matched_initialization_ablation": [],
+      "rows": [
+        {
+          "method": "core",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 0,
+          "valid_complete_measurement_n": 0,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5229898624046931,
+            "linf_stretch": 1.5386296964399198,
+            "texture_texel_ratio": 0.3494475538080389,
+            "texture_texels": 366422.3181818182,
+            "sae_rgb255": 1.2358528669050342,
+            "flip_mean": 0.002813329676097386,
+            "occupancy": 0.43460311810359525
+          },
+          "runtime_seconds": null,
+          "runtime_seconds_all_attempts": null,
+          "peak_memory_mib": null,
+          "peak_memory_mib_all_attempts": null,
+          "l2_stretch": 1.5229898624046931,
+          "linf_stretch": 1.5386296964399198,
+          "texture_texel_ratio": 0.3494475538080389,
+          "texture_texels": 366422.3181818182,
+          "sae_rgb255": 1.2358528669050342,
+          "flip_mean": 0.002813329676097386,
+          "occupancy": 0.43460311810359525
+        },
+        {
+          "method": "adaptive",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 0,
+          "valid_complete_measurement_n": 0,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5277483679377015,
+            "linf_stretch": 1.5696078490809902,
+            "texture_texel_ratio": 0.3417477607727051,
+            "texture_texels": 358348.5,
+            "sae_rgb255": 1.1920603181146368,
+            "flip_mean": 0.0028280066623913376,
+            "occupancy": 0.44203771475385006
+          },
+          "runtime_seconds": null,
+          "runtime_seconds_all_attempts": null,
+          "peak_memory_mib": null,
+          "peak_memory_mib_all_attempts": null,
+          "l2_stretch": 1.5277483679377015,
+          "linf_stretch": 1.5696078490809902,
+          "texture_texel_ratio": 0.3417477607727051,
+          "texture_texels": 358348.5,
+          "sae_rgb255": 1.1920603181146368,
+          "flip_mean": 0.0028280066623913376,
+          "occupancy": 0.44203771475385006
+        },
+        {
+          "method": "full",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5212368252712267,
+            "linf_stretch": 1.5228310046561386,
+            "texture_texel_ratio": 0.2245502471923828,
+            "texture_texels": 235458,
+            "sae_rgb255": 1.1044039367516592,
+            "flip_mean": 0.002787081616671375,
+            "occupancy": 0.6579433376441693
+          },
+          "runtime_seconds": 215.61305080454488,
+          "runtime_seconds_all_attempts": 215.61305080454488,
+          "peak_memory_mib": 264.7111150568182,
+          "peak_memory_mib_all_attempts": 264.7111150568182,
+          "l2_stretch": 1.5212368252712267,
+          "linf_stretch": 1.5228310046561386,
+          "texture_texel_ratio": 0.2245502471923828,
+          "texture_texels": 235458,
+          "sae_rgb255": 1.1044039367516592,
+          "flip_mean": 0.002787081616671375,
+          "occupancy": 0.6579433376441693
+        }
+      ],
+      "quality_storage_only_no_partial_cost_comparison": true,
+      "adaptive_reduction_relative_to_core": 0.022034187824257923,
+      "full_reduction_relative_to_core": 0.35741359541542417,
+      "core_description": "uniform density, eight-start quality ensemble and its existing silhouette compaction",
+      "adaptive_description": "same initialization plus adaptive chart density",
+      "full_description": "additional quality-conditioned phase/global refinement and texel-exact splitting",
+      "published_numeric_rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "texture_texels": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-12
+        }
+      }
+    },
+    "sketchfab64": {
+      "common_valid_n": 24,
+      "asset_ids": [
+        "abra",
+        "chinese_chess",
+        "chinese_lantern",
+        "companion_cube",
+        "cooking_pot",
+        "ekans",
+        "gameboy_pokemon",
+        "garlic",
+        "hydria",
+        "jupiter",
+        "lemon",
+        "majora_mask",
+        "mimikyu",
+        "patch_of_heaven",
+        "portal_gun",
+        "saw_bidenhander_sword",
+        "shiba_inu",
+        "sofa",
+        "space_maintenance_robot",
+        "sudowoodo",
+        "sword-test",
+        "torii",
+        "wood_stick",
+        "zaku"
+      ],
+      "excluded_from_historical_matched_initialization_ablation": [
+        {
+          "asset_id": "jar_with_dragon",
+          "reason": "No exact historical initialization-output linkage for the predeclared common ablation subset; not an invalid input or a failed final method output",
+          "current_own_initial_statuses": {
+            "sharedatlas_8start": "ok",
+            "sharedatlas_8start_adaptive": "ok"
+          },
+          "proof": {
+            "sharedatlas_8start": {
+              "actual": {
+                "id": "sharedatlas_8start",
+                "label": "SharedAtlas expanded 8-start",
+                "classification": "ours_improved",
+                "ranking_comparable": true,
+                "comparison_scope": "fixed_chart_control",
+                "status": "ok",
+                "l2_stretch": 1.5238095238095148,
+                "linf_stretch": 1.5238095407477434,
+                "adaptive_chart_scales": false,
+                "minimum_chart_texel_scale": 1344,
+                "maximum_chart_texel_scale": 1344,
+                "occupancy": 0.6213974369488817,
+                "atlas_width": 1285,
+                "atlas_height": 1281,
+                "cropped_occupancy": 0.6213974369488817,
+                "cropped_atlas_width": 1285,
+                "cropped_atlas_height": 1281,
+                "stored_charts": 39,
+                "physical_charts": 39,
+                "minimum_gutter_px": 4,
+                "packing_time_ms": 390799.01220000006,
+                "total_time_ms": 391291.8815,
+                "runtime_seconds": 391.29188150000004,
+                "peak_memory_mb": 110.2890625,
+                "texture_texels": 1646085,
+                "texture_texel_ratio": 0.3924572467803955,
+                "compression_ratio": 0.6075427532196045,
+                "cropped_texture_texels": 1646085,
+                "cropped_texture_texel_ratio": 0.3924572467803955,
+                "texture_uncompressed_rgb8_bytes": 4938255,
+                "texture_png_bytes": 1522277,
+                "sae_rgb255": 5.52478811452239,
+                "flip_mean": 0.00961267575621605,
+                "flip_count": 0,
+                "degenerate_3d_count": 0,
+                "degenerate_uv_count": 0,
+                "geometric_self_overlap_pair_count": 0,
+                "inter_chart_overlap_pixels": 0,
+                "out_of_bounds_pixels": 0,
+                "atlas": "repo:build/g47d/w31/o/assets/jar_with_dragon/sharedatlas_8start/atlas.png",
+                "quality_metrics": "repo:build/g47d/w31/o/assets/jar_with_dragon/sharedatlas_8start/quality_metrics.json",
+                "provenance": "repo:build/g47d/w31/o/assets/jar_with_dragon/sharedatlas_8start/run_provenance.json",
+                "elapsed_seconds": 404.5193275999627
+              },
+              "old_output_proof": {
+                "actual_status": "ok",
+                "old_status": "failed",
+                "status_equal": false,
+                "old_cost_reused": false,
+                "all_semantic_fields_match": false
+              }
+            },
+            "sharedatlas_8start_adaptive": {
+              "actual": {
+                "id": "sharedatlas_8start_adaptive",
+                "label": "SharedAtlas expanded 8-start + adaptive density",
+                "classification": "ours_improved",
+                "ranking_comparable": true,
+                "comparison_scope": "fixed_chart_control",
+                "status": "ok",
+                "l2_stretch": 1.5470204137578119,
+                "linf_stretch": 1.6000000161320473,
+                "adaptive_chart_scales": true,
+                "minimum_chart_texel_scale": 1280,
+                "maximum_chart_texel_scale": 1376,
+                "occupancy": 0.6245184213451359,
+                "atlas_width": 1277,
+                "atlas_height": 1247,
+                "cropped_occupancy": 0.6245184213451359,
+                "cropped_atlas_width": 1277,
+                "cropped_atlas_height": 1247,
+                "stored_charts": 39,
+                "physical_charts": 39,
+                "minimum_gutter_px": 4,
+                "packing_time_ms": 445916.044,
+                "total_time_ms": 446464.5751,
+                "runtime_seconds": 446.4645751,
+                "peak_memory_mb": 110.06640625,
+                "texture_texels": 1592419,
+                "texture_texel_ratio": 0.37966227531433105,
+                "compression_ratio": 0.620337724685669,
+                "cropped_texture_texels": 1592419,
+                "cropped_texture_texel_ratio": 0.37966227531433105,
+                "texture_uncompressed_rgb8_bytes": 4777257,
+                "texture_png_bytes": 1495807,
+                "sae_rgb255": 5.550139459444018,
+                "flip_mean": 0.009668701328337193,
+                "flip_count": 0,
+                "degenerate_3d_count": 0,
+                "degenerate_uv_count": 0,
+                "geometric_self_overlap_pair_count": 0,
+                "inter_chart_overlap_pixels": 0,
+                "out_of_bounds_pixels": 0,
+                "atlas": "repo:build/g47d/w31/o/assets/jar_with_dragon/sharedatlas_8start_adaptive/atlas.png",
+                "quality_metrics": "repo:build/g47d/w31/o/assets/jar_with_dragon/sharedatlas_8start_adaptive/quality_metrics.json",
+                "provenance": "repo:build/g47d/w31/o/assets/jar_with_dragon/sharedatlas_8start_adaptive/run_provenance.json",
+                "elapsed_seconds": 459.7143879000214
+              },
+              "old_output_proof": {
+                "actual_status": "ok",
+                "old_status": "failed",
+                "status_equal": false,
+                "old_cost_reused": false,
+                "all_semantic_fields_match": false
+              }
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "method": "core",
+          "attempted_n": 24,
+          "valid_n": 24,
+          "complete_measurement_n": 0,
+          "valid_complete_measurement_n": 0,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5233369054764314,
+            "linf_stretch": 1.5237568731808668,
+            "texture_texel_ratio": 0.4334002633889516,
+            "texture_texels": 525916.2083333334,
+            "sae_rgb255": 8.925553324194098,
+            "flip_mean": 0.008679438647959614,
+            "occupancy": 0.6099301806499173
+          },
+          "runtime_seconds": null,
+          "runtime_seconds_all_attempts": null,
+          "peak_memory_mib": null,
+          "peak_memory_mib_all_attempts": null,
+          "l2_stretch": 1.5233369054764314,
+          "linf_stretch": 1.5237568731808668,
+          "texture_texel_ratio": 0.4334002633889516,
+          "texture_texels": 525916.2083333334,
+          "sae_rgb255": 8.925553324194098,
+          "flip_mean": 0.008679438647959614,
+          "occupancy": 0.6099301806499173
+        },
+        {
+          "method": "adaptive",
+          "attempted_n": 24,
+          "valid_n": 24,
+          "complete_measurement_n": 0,
+          "valid_complete_measurement_n": 0,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5444661189101754,
+            "linf_stretch": 1.7316814793181912,
+            "texture_texel_ratio": 0.4146513044834137,
+            "texture_texels": 503926.9583333333,
+            "sae_rgb255": 10.018407096097231,
+            "flip_mean": 0.009065445546487657,
+            "occupancy": 0.6299353091371974
+          },
+          "runtime_seconds": null,
+          "runtime_seconds_all_attempts": null,
+          "peak_memory_mib": null,
+          "peak_memory_mib_all_attempts": null,
+          "l2_stretch": 1.5444661189101754,
+          "linf_stretch": 1.7316814793181912,
+          "texture_texel_ratio": 0.4146513044834137,
+          "texture_texels": 503926.9583333333,
+          "sae_rgb255": 10.018407096097231,
+          "flip_mean": 0.009065445546487657,
+          "occupancy": 0.6299353091371974
+        },
+        {
+          "method": "full",
+          "attempted_n": 24,
+          "valid_n": 24,
+          "complete_measurement_n": 24,
+          "valid_complete_measurement_n": 24,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.490945122039192,
+            "linf_stretch": 1.4926440808389319,
+            "texture_texel_ratio": 0.4111415247122447,
+            "texture_texels": 494001.7083333333,
+            "sae_rgb255": 8.555041365708213,
+            "flip_mean": 0.008236319925345015,
+            "occupancy": 0.6668809863557548
+          },
+          "runtime_seconds": 809.828249195838,
+          "runtime_seconds_all_attempts": 809.828249195838,
+          "peak_memory_mib": 448.1829427083333,
+          "peak_memory_mib_all_attempts": 448.1829427083333,
+          "l2_stretch": 1.490945122039192,
+          "linf_stretch": 1.4926440808389319,
+          "texture_texel_ratio": 0.4111415247122447,
+          "texture_texels": 494001.7083333333,
+          "sae_rgb255": 8.555041365708213,
+          "flip_mean": 0.008236319925345015,
+          "occupancy": 0.6668809863557548
+        }
+      ],
+      "quality_storage_only_no_partial_cost_comparison": true,
+      "adaptive_reduction_relative_to_core": 0.04181131832708784,
+      "full_reduction_relative_to_core": 0.06068362125810767,
+      "core_description": "uniform density, eight-start quality ensemble and its existing silhouette compaction",
+      "adaptive_description": "same initialization plus adaptive chart density",
+      "full_description": "additional quality-conditioned phase/global refinement and texel-exact splitting",
+      "published_numeric_rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "texture_texels": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "core"
+          ],
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "full"
+          ],
+          "second_underline": [
+            "adaptive"
+          ],
+          "absolute_tolerance": 1e-12
+        }
+      }
+    }
+  },
+  "published_columns": [
+    "l2_stretch",
+    "linf_stretch",
+    "texture_texel_ratio",
+    "texture_texels",
+    "sae_rgb255",
+    "flip_mean",
+    "occupancy"
+  ],
+  "cost_note": "Table3 compares quality/storage, not matched construction time. Core/Adaptive cost fields remain null; available Full costs do not supply a component-timing comparison."
+}

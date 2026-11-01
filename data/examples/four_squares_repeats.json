@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "relative_tolerance": 1e-8,
+  "repeat_groups": [
+    {
+      "id": "squares",
+      "permission": "may_share",
+      "canonical_component": 0,
+      "members": [
+        {
+          "component": 1,
+          "vertex_to_canonical": [0, 1, 2, 3],
+          "face_to_canonical": [0, 1]
+        },
+        {
+          "component": 2,
+          "vertex_to_canonical": [0, 1, 2, 3],
+          "face_to_canonical": [0, 1]
+        },
+        {
+          "component": 3,
+          "vertex_to_canonical": [0, 1, 2, 3],
+          "face_to_canonical": [0, 1]
+        }
+      ]
+    }
+  ]
+}

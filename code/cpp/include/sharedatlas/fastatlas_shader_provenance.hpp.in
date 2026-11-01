@@ -1,0 +1,18 @@
+#pragma once
+
+#include <string_view>
+
+namespace sharedatlas {
+
+inline constexpr std::string_view kFastAtlasOfficialShaderUrl =
+    "https://www.cs.ubc.ca/labs/imager/tr/2025/fastatlas/data/shaders.zip";
+inline constexpr std::string_view kFastAtlasOfficialShaderArchiveSha256 =
+    "00ce31f745a65d85867dd1d695fdbadedf82a63c124b3d1cacf5c16433cbe43a";
+inline constexpr std::string_view kFastAtlasFoldShaderSha256 =
+    "@FASTATLAS_FOLD_SHA256@";
+inline constexpr std::string_view kFastAtlasOverfillShaderSha256 =
+    "@FASTATLAS_OVERFILL_SHA256@";
+inline constexpr std::string_view kFastAtlasPushShaderSha256 =
+    "@FASTATLAS_PUSH_SHA256@";
+
+}  // namespace sharedatlas

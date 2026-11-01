@@ -1,0 +1,25 @@
+{
+  "version": "current-conditioned-complete47-v1",
+  "output_root": "build/experiments/guarded47d",
+  "worker_root": "build/g47d",
+  "frozen_method_reference": "build/experiments/guarded47c",
+  "dataset_counts": {"boxcutter67": 22, "sketchfab64": 25},
+  "outer_workers": 2,
+  "blas_threads_per_worker": 2,
+  "sample_interval_seconds": 0.1,
+  "mode": "texture-size",
+  "old_output_compatibility_required": false,
+  "old_pilot_outputs_in_formal_means": false,
+  "continue_after_invalid_or_failed_asset": true,
+  "quality_reporting": {
+    "sae_samples": 200000,
+    "render_size": 512,
+    "pixels_per_degree": 67.0,
+    "padding": 2,
+    "comparison_absolute_tolerance": 0.00000001,
+    "comparison_relative_tolerance": 0.000000001
+  },
+  "baseline_cost_policy": "Reuse a previously measured raw-to-RGB8 baseline cost only after exact status, geometry, physical partition, dimensions, actual RGB8 pixels and quality/storage proof; changed outcomes retain their actual new status and no unmatched cost.",
+  "failed_attempt_policy": "All47 attempted assets and all3 baseline outcomes are retained. Performance means cover every attempted asset only when every attempt has complete measurement; quality means explicitly state valid-output counts. No missing result, timeout or unavailable memory is replaced with zero.",
+  "launch_policy": "Prepare and independent review first. No automatic launch or extra pilot; an explicit run command starts the formal47, including fresh formal executions of knot and Abra."
+}

@@ -1,0 +1,25 @@
+title: SharedAtlas
+description: Quality-Preserving Texture-Size Reduction with Completed-Atlas Feedback
+theme: jekyll-theme-cayman
+show_downloads: false
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - RELEASE_MANIFEST.json
+  - code/build_release
+  - code/.venv
+  - code/runs
+  - data/raw
+  - .gitignore

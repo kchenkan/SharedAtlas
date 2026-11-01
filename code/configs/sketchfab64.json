@@ -1,0 +1,594 @@
+{
+  "id": "knodt_gao_sketchfab64_official",
+  "name": "Knodt--Gao Sketchfab-64 official textured corpus",
+  "selection": "All 64 models in ACM TOG supplement File003",
+  "input_mode": "source-uv",
+  "quality_signal": "source diffuse albedo sampled through original UVs",
+  "source_archive": "D:\\ResearchProjects\\SharedAtlas\\data\\external\\knodt_gao_sketchfab64\\tog-24-0100-File003.zip",
+  "source_archive_sha256": "7223737f04a5d2c1e81ba54de38297feb41cac17d5420968a979452a3553cb61",
+  "source_classification": "exact public supplement; deterministic triangulation only",
+  "normalization": {
+    "polygon_triangulation": "deterministic fan preserving OBJ corner tokens",
+    "non_square_texture_policy": "bottom-left square embedding with pixel-aligned UV scaling; storage denominator remains original width times height",
+    "triangulated_input_count": 13,
+    "virtualized_texture_count": 3
+  },
+  "assets": [
+    {
+      "id": "abra",
+      "label": "abra",
+      "mesh": "abra/input.obj",
+      "metadata": "abra/metadata.json",
+      "source_texture": "abra/source_albedo.png",
+      "input_resolution": 512,
+      "input_texture_texels": 131072
+    },
+    {
+      "id": "andromeda_robot",
+      "label": "andromeda robot",
+      "mesh": "andromeda_robot/input.obj",
+      "metadata": "andromeda_robot/metadata.json",
+      "source_texture": "andromeda_robot/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "boss_monster_guy",
+      "label": "boss monster guy",
+      "mesh": "boss_monster_guy/input.obj",
+      "metadata": "boss_monster_guy/metadata.json",
+      "source_texture": "boss_monster_guy/source_albedo.png",
+      "input_resolution": 512,
+      "input_texture_texels": 262144
+    },
+    {
+      "id": "broad_sword",
+      "label": "broad sword",
+      "mesh": "broad_sword/input.obj",
+      "metadata": "broad_sword/metadata.json",
+      "source_texture": "broad_sword/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "chinese_chess",
+      "label": "chinese chess",
+      "mesh": "chinese_chess/input.obj",
+      "metadata": "chinese_chess/metadata.json",
+      "source_texture": "chinese_chess/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "chinese_lantern",
+      "label": "chinese lantern",
+      "mesh": "chinese_lantern/input.obj",
+      "metadata": "chinese_lantern/metadata.json",
+      "source_texture": "chinese_lantern/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "chunky_knight",
+      "label": "chunky knight",
+      "mesh": "chunky_knight/input.obj",
+      "metadata": "chunky_knight/metadata.json",
+      "source_texture": "chunky_knight/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "companion_cube",
+      "label": "companion cube",
+      "mesh": "companion_cube/input.obj",
+      "metadata": "companion_cube/metadata.json",
+      "source_texture": "companion_cube/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "cooking_pot",
+      "label": "cooking pot",
+      "mesh": "cooking_pot/input.obj",
+      "metadata": "cooking_pot/metadata.json",
+      "source_texture": "cooking_pot/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "corrupted_jacket",
+      "label": "corrupted jacket",
+      "mesh": "corrupted_jacket/input.obj",
+      "metadata": "corrupted_jacket/metadata.json",
+      "source_texture": "corrupted_jacket/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "cyberpunk_building",
+      "label": "cyberpunk building",
+      "mesh": "cyberpunk_building/input.obj",
+      "metadata": "cyberpunk_building/metadata.json",
+      "source_texture": "cyberpunk_building/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "cyberpunk_jacket",
+      "label": "cyberpunk jacket",
+      "mesh": "cyberpunk_jacket/input.obj",
+      "metadata": "cyberpunk_jacket/metadata.json",
+      "source_texture": "cyberpunk_jacket/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "deserted_ruined_building",
+      "label": "deserted ruined building",
+      "mesh": "deserted_ruined_building/input.obj",
+      "metadata": "deserted_ruined_building/metadata.json",
+      "source_texture": "deserted_ruined_building/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "duck",
+      "label": "duck",
+      "mesh": "duck/input.obj",
+      "metadata": "duck/metadata.json",
+      "source_texture": "duck/source_albedo.png",
+      "input_resolution": 512,
+      "input_texture_texels": 262144
+    },
+    {
+      "id": "ekans",
+      "label": "ekans",
+      "mesh": "ekans/input.obj",
+      "metadata": "ekans/metadata.json",
+      "source_texture": "ekans/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "evil_cutter",
+      "label": "evil cutter",
+      "mesh": "evil_cutter/input.obj",
+      "metadata": "evil_cutter/metadata.json",
+      "source_texture": "evil_cutter/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "fancy_jacket",
+      "label": "fancy jacket",
+      "mesh": "fancy_jacket/input.obj",
+      "metadata": "fancy_jacket/metadata.json",
+      "source_texture": "fancy_jacket/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "gameboy_pokemon",
+      "label": "gameboy pokemon",
+      "mesh": "gameboy_pokemon/input.obj",
+      "metadata": "gameboy_pokemon/metadata.json",
+      "source_texture": "gameboy_pokemon/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "garen",
+      "label": "garen",
+      "mesh": "garen/input.obj",
+      "metadata": "garen/metadata.json",
+      "source_texture": "garen/source_albedo.jpg",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "garlic",
+      "label": "garlic",
+      "mesh": "garlic/input.obj",
+      "metadata": "garlic/metadata.json",
+      "source_texture": "garlic/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "guitar_backpack",
+      "label": "guitar backpack",
+      "mesh": "guitar_backpack/input.obj",
+      "metadata": "guitar_backpack/metadata.json",
+      "source_texture": "guitar_backpack/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "home-monster",
+      "label": "home-monster",
+      "mesh": "home-monster/input.obj",
+      "metadata": "home-monster/metadata.json",
+      "source_texture": "home-monster/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "hydria",
+      "label": "hydria",
+      "mesh": "hydria/input.obj",
+      "metadata": "hydria/metadata.json",
+      "source_texture": "hydria/source_albedo.jpg",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "isometric_building",
+      "label": "isometric building",
+      "mesh": "isometric_building/input.obj",
+      "metadata": "isometric_building/metadata.json",
+      "source_texture": "isometric_building/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "jar_with_dragon",
+      "label": "jar with dragon",
+      "mesh": "jar_with_dragon/input.obj",
+      "metadata": "jar_with_dragon/metadata.json",
+      "source_texture": "jar_with_dragon/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "jupiter",
+      "label": "jupiter",
+      "mesh": "jupiter/input.obj",
+      "metadata": "jupiter/metadata.json",
+      "source_texture": "jupiter/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 524288
+    },
+    {
+      "id": "lady_chapel_smr",
+      "label": "lady chapel smr",
+      "mesh": "lady_chapel_smr/input.obj",
+      "metadata": "lady_chapel_smr/metadata.json",
+      "source_texture": "lady_chapel_smr/source_albedo.jpg",
+      "input_resolution": 4096,
+      "input_texture_texels": 16777216
+    },
+    {
+      "id": "lapras",
+      "label": "lapras",
+      "mesh": "lapras/input.obj",
+      "metadata": "lapras/metadata.json",
+      "source_texture": "lapras/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "legend-of-zelda-majoras-mask-happy-mask-salesman",
+      "label": "legend-of-zelda-majoras-mask-happy-mask-salesman",
+      "mesh": "legend-of-zelda-majoras-mask-happy-mask-salesman/input.obj",
+      "metadata": "legend-of-zelda-majoras-mask-happy-mask-salesman/metadata.json",
+      "source_texture": "legend-of-zelda-majoras-mask-happy-mask-salesman/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "lego_figure",
+      "label": "lego figure",
+      "mesh": "lego_figure/input.obj",
+      "metadata": "lego_figure/metadata.json",
+      "source_texture": "lego_figure/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "lemon",
+      "label": "lemon",
+      "mesh": "lemon/input.obj",
+      "metadata": "lemon/metadata.json",
+      "source_texture": "lemon/source_albedo.png",
+      "input_resolution": 512,
+      "input_texture_texels": 262144
+    },
+    {
+      "id": "majora_mask",
+      "label": "majora mask",
+      "mesh": "majora_mask/input.obj",
+      "metadata": "majora_mask/metadata.json",
+      "source_texture": "majora_mask/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "medieval_chest",
+      "label": "medieval chest",
+      "mesh": "medieval_chest/input.obj",
+      "metadata": "medieval_chest/metadata.json",
+      "source_texture": "medieval_chest/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "mimikyu",
+      "label": "mimikyu",
+      "mesh": "mimikyu/input.obj",
+      "metadata": "mimikyu/metadata.json",
+      "source_texture": "mimikyu/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "monster_fox",
+      "label": "monster fox",
+      "mesh": "monster_fox/input.obj",
+      "metadata": "monster_fox/metadata.json",
+      "source_texture": "monster_fox/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "pantheon",
+      "label": "pantheon",
+      "mesh": "pantheon/input.obj",
+      "metadata": "pantheon/metadata.json",
+      "source_texture": "pantheon/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "patch_of_heaven",
+      "label": "patch of heaven",
+      "mesh": "patch_of_heaven/input.obj",
+      "metadata": "patch_of_heaven/metadata.json",
+      "source_texture": "patch_of_heaven/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "pony_cartoon",
+      "label": "pony cartoon",
+      "mesh": "pony_cartoon/input.obj",
+      "metadata": "pony_cartoon/metadata.json",
+      "source_texture": "pony_cartoon/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "portal_gun",
+      "label": "portal gun",
+      "mesh": "portal_gun/input.obj",
+      "metadata": "portal_gun/metadata.json",
+      "source_texture": "portal_gun/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "portal_turret",
+      "label": "portal turret",
+      "mesh": "portal_turret/input.obj",
+      "metadata": "portal_turret/metadata.json",
+      "source_texture": "portal_turret/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "quina",
+      "label": "quina",
+      "mesh": "quina/input.obj",
+      "metadata": "quina/metadata.json",
+      "source_texture": "quina/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "robo",
+      "label": "robo",
+      "mesh": "robo/input.obj",
+      "metadata": "robo/metadata.json",
+      "source_texture": "robo/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "rusty_robot",
+      "label": "rusty robot",
+      "mesh": "rusty_robot/input.obj",
+      "metadata": "rusty_robot/metadata.json",
+      "source_texture": "rusty_robot/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "sad-toaster",
+      "label": "sad-toaster",
+      "mesh": "sad-toaster/input.obj",
+      "metadata": "sad-toaster/metadata.json",
+      "source_texture": "sad-toaster/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "san-francisco-lower-haight-mural",
+      "label": "san-francisco-lower-haight-mural",
+      "mesh": "san-francisco-lower-haight-mural/input.obj",
+      "metadata": "san-francisco-lower-haight-mural/metadata.json",
+      "source_texture": "san-francisco-lower-haight-mural/source_albedo.png",
+      "input_resolution": 4096,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "saw_bidenhander_sword",
+      "label": "saw bidenhander sword",
+      "mesh": "saw_bidenhander_sword/input.obj",
+      "metadata": "saw_bidenhander_sword/metadata.json",
+      "source_texture": "saw_bidenhander_sword/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "sci_fi_low_poly",
+      "label": "sci fi low poly",
+      "mesh": "sci_fi_low_poly/input.obj",
+      "metadata": "sci_fi_low_poly/metadata.json",
+      "source_texture": "sci_fi_low_poly/source_albedo.jpg",
+      "input_resolution": 4096,
+      "input_texture_texels": 16777216
+    },
+    {
+      "id": "shiba_inu",
+      "label": "shiba inu",
+      "mesh": "shiba_inu/input.obj",
+      "metadata": "shiba_inu/metadata.json",
+      "source_texture": "shiba_inu/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "ship_wheel",
+      "label": "ship wheel",
+      "mesh": "ship_wheel/input.obj",
+      "metadata": "ship_wheel/metadata.json",
+      "source_texture": "ship_wheel/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "sofa",
+      "label": "sofa",
+      "mesh": "sofa/input.obj",
+      "metadata": "sofa/metadata.json",
+      "source_texture": "sofa/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "sora",
+      "label": "sora",
+      "mesh": "sora/input.obj",
+      "metadata": "sora/metadata.json",
+      "source_texture": "sora/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "space_maintenance_robot",
+      "label": "space maintenance robot",
+      "mesh": "space_maintenance_robot/input.obj",
+      "metadata": "space_maintenance_robot/metadata.json",
+      "source_texture": "space_maintenance_robot/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "spot",
+      "label": "spot",
+      "mesh": "spot/input.obj",
+      "metadata": "spot/metadata.json",
+      "source_texture": "spot/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "stylized_sword",
+      "label": "stylized sword",
+      "mesh": "stylized_sword/input.obj",
+      "metadata": "stylized_sword/metadata.json",
+      "source_texture": "stylized_sword/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "sudowoodo",
+      "label": "sudowoodo",
+      "mesh": "sudowoodo/input.obj",
+      "metadata": "sudowoodo/metadata.json",
+      "source_texture": "sudowoodo/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "sword-test",
+      "label": "sword-test",
+      "mesh": "sword-test/input.obj",
+      "metadata": "sword-test/metadata.json",
+      "source_texture": "sword-test/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "torii",
+      "label": "torii",
+      "mesh": "torii/input.obj",
+      "metadata": "torii/metadata.json",
+      "source_texture": "torii/source_albedo.png",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "tradafir",
+      "label": "tradafir",
+      "mesh": "tradafir/input.obj",
+      "metadata": "tradafir/metadata.json",
+      "source_texture": "tradafir/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "turtle",
+      "label": "turtle",
+      "mesh": "turtle/input.obj",
+      "metadata": "turtle/metadata.json",
+      "source_texture": "turtle/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "turtle_kaiju",
+      "label": "turtle kaiju",
+      "mesh": "turtle_kaiju/input.obj",
+      "metadata": "turtle_kaiju/metadata.json",
+      "source_texture": "turtle_kaiju/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "vivi-ornitier",
+      "label": "vivi-ornitier",
+      "mesh": "vivi-ornitier/input.obj",
+      "metadata": "vivi-ornitier/metadata.json",
+      "source_texture": "vivi-ornitier/source_albedo.png",
+      "input_resolution": 2048,
+      "input_texture_texels": 4194304
+    },
+    {
+      "id": "winthrop-hall",
+      "label": "winthrop-hall",
+      "mesh": "winthrop-hall/input.obj",
+      "metadata": "winthrop-hall/metadata.json",
+      "source_texture": "winthrop-hall/source_albedo.jpg",
+      "input_resolution": 4096,
+      "input_texture_texels": 16777216
+    },
+    {
+      "id": "wood_stick",
+      "label": "wood stick",
+      "mesh": "wood_stick/input.obj",
+      "metadata": "wood_stick/metadata.json",
+      "source_texture": "wood_stick/source_albedo.jpg",
+      "input_resolution": 1024,
+      "input_texture_texels": 1048576
+    },
+    {
+      "id": "zaku",
+      "label": "zaku",
+      "mesh": "zaku/input.obj",
+      "metadata": "zaku/metadata.json",
+      "source_texture": "zaku/source_albedo.png",
+      "input_resolution": 512,
+      "input_texture_texels": 262144
+    }
+  ]
+}

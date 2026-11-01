@@ -1,0 +1,660 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "release": "published-results-20261101",
+    "source_report_artifact_id": "repo:build/experiments/paper_table2_fresh_box_20261101_v1/results.json",
+    "source_report_sha256": "35ec41aeef883c410f08d2580620c1730f03d919996c2c80e632c400ca113521",
+    "manuscript_artifact_id": "repo:paper/main.tex",
+    "manuscript_sha256": "51b6c2d07c7f97b1e47c3b1ed5895d3fbacd016ffa58d9445945e6acbf9988da",
+    "path_policy": "repo: identifiers are provenance IDs in the study workspace, not bundled files",
+    "method_runs_performed_by_export": 0,
+    "scope": "Published 470-record report, fresh BoxCutter Standalone22, unchanged Sketchfab25 and current historical Table3; no unpublished follow-up ablation"
+  },
+  "table": 1,
+  "mode": "fixed-budget",
+  "method_display_names": {
+    "chameleon_reference": "Chameleon",
+    "fastatlas_official_shader_port": "FastAtlas",
+    "xatlas_official": "xatlas",
+    "conditioned": "SharedAtlas",
+    "standalone": "Standalone SharedAtlas",
+    "core": "Core (uniform scale)",
+    "adaptive": "+ Adaptive",
+    "full": "Full SharedAtlas"
+  },
+  "groups": {
+    "boxcutter67": {
+      "rows": [
+        {
+          "method": "chameleon_reference",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.0449493960815106,
+            "linf_stretch": 1.0449494063000389,
+            "texture_texel_ratio": 1,
+            "texture_texels": 1048576,
+            "sae_rgb255": 0.5413918442157134,
+            "flip_mean": 0.0015075071880181151,
+            "occupancy": 0.33746030113913794
+          },
+          "runtime_seconds": 1.7113756636337547,
+          "runtime_seconds_all_attempts": 1.7113756636337547,
+          "peak_memory_mib": 199.45827414772728,
+          "peak_memory_mib_all_attempts": 199.45827414772728,
+          "l2_stretch": 1.0449493960815106,
+          "linf_stretch": 1.0449494063000389,
+          "texture_texel_ratio": 1,
+          "texture_texels": 1048576,
+          "sae_rgb255": 0.5413918442157134,
+          "flip_mean": 0.0015075071880181151,
+          "occupancy": 0.33746030113913794
+        },
+        {
+          "method": "fastatlas_official_shader_port",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.0510722507463524,
+            "linf_stretch": 1.0510722608985485,
+            "texture_texel_ratio": 1,
+            "texture_texels": 1048576,
+            "sae_rgb255": 0.5439335003763145,
+            "flip_mean": 0.0015149148060696791,
+            "occupancy": 0.3387869054620916
+          },
+          "runtime_seconds": 1.9404206454531627,
+          "runtime_seconds_all_attempts": 1.9404206454531627,
+          "peak_memory_mib": 199.2256747159091,
+          "peak_memory_mib_all_attempts": 199.2256747159091,
+          "l2_stretch": 1.0510722507463524,
+          "linf_stretch": 1.0510722608985485,
+          "texture_texel_ratio": 1,
+          "texture_texels": 1048576,
+          "sae_rgb255": 0.5439335003763145,
+          "flip_mean": 0.0015149148060696791,
+          "occupancy": 0.3387869054620916
+        },
+        {
+          "method": "xatlas_official",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.0332475829102115,
+            "linf_stretch": 1.0751776408734113,
+            "texture_texel_ratio": 1,
+            "texture_texels": 1048576,
+            "sae_rgb255": 0.5257536240989695,
+            "flip_mean": 0.0014702026098596186,
+            "occupancy": 0.36174327676946466
+          },
+          "runtime_seconds": 18.38892827272701,
+          "runtime_seconds_all_attempts": 18.38892827272701,
+          "peak_memory_mib": 202.8515625,
+          "peak_memory_mib_all_attempts": 202.8515625,
+          "l2_stretch": 1.0332475829102115,
+          "linf_stretch": 1.0751776408734113,
+          "texture_texel_ratio": 1,
+          "texture_texels": 1048576,
+          "sae_rgb255": 0.5257536240989695,
+          "flip_mean": 0.0014702026098596186,
+          "occupancy": 0.36174327676946466
+        },
+        {
+          "method": "conditioned",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.0213906665512757,
+            "linf_stretch": 1.0219890213992469,
+            "texture_texel_ratio": 1,
+            "texture_texels": 1048576,
+            "sae_rgb255": 0.48934767109763666,
+            "flip_mean": 0.0014459517313463782,
+            "occupancy": 0.3773384961214932
+          },
+          "runtime_seconds": 226.33985888182758,
+          "runtime_seconds_all_attempts": 226.33985888182758,
+          "peak_memory_mib": 310.5484730113636,
+          "peak_memory_mib_all_attempts": 310.5484730113636,
+          "l2_stretch": 1.0213906665512757,
+          "linf_stretch": 1.0219890213992469,
+          "texture_texel_ratio": 1,
+          "texture_texels": 1048576,
+          "sae_rgb255": 0.48934767109763666,
+          "flip_mean": 0.0014459517313463782,
+          "occupancy": 0.3773384961214932
+        },
+        {
+          "method": "standalone",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.0063097140536295,
+            "linf_stretch": 1.006309720585035,
+            "texture_texel_ratio": 1,
+            "texture_texels": 1048576,
+            "sae_rgb255": 0.5267144182873259,
+            "flip_mean": 0.001421755547529425,
+            "occupancy": 0.392214298248291
+          },
+          "runtime_seconds": 30.352618740913883,
+          "runtime_seconds_all_attempts": 30.352618740913883,
+          "peak_memory_mib": 295.7132457386364,
+          "peak_memory_mib_all_attempts": 295.7132457386364,
+          "l2_stretch": 1.0063097140536295,
+          "linf_stretch": 1.006309720585035,
+          "texture_texel_ratio": 1,
+          "texture_texels": 1048576,
+          "sae_rgb255": 0.5267144182873259,
+          "flip_mean": 0.001421755547529425,
+          "occupancy": 0.392214298248291
+        }
+      ],
+      "rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "not_ranked": "controlled equal allocation"
+        },
+        "texture_texels": {
+          "not_ranked": "controlled equal allocation"
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "xatlas_official"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "fastatlas_official_shader_port"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-09
+        }
+      },
+      "published_numeric_rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "xatlas_official"
+          ],
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "fastatlas_official_shader_port"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "absolute_tolerance": 1e-09
+        }
+      }
+    },
+    "sketchfab64": {
+      "rows": [
+        {
+          "method": "chameleon_reference",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.1615879205151813,
+            "linf_stretch": 1.1615879310655843,
+            "texture_texel_ratio": 1.08,
+            "texture_texels": 1457520.64,
+            "sae_rgb255": 6.006387761592067,
+            "flip_mean": 0.006128026441438124,
+            "occupancy": 0.4384699821472168
+          },
+          "runtime_seconds": 3.418919332001824,
+          "runtime_seconds_all_attempts": 3.418919332001824,
+          "peak_memory_mib": 327.32328125,
+          "peak_memory_mib_all_attempts": 327.32328125,
+          "l2_stretch": 1.1615879205151813,
+          "linf_stretch": 1.1615879310655843,
+          "texture_texel_ratio": 1.08,
+          "texture_texels": 1457520.64,
+          "sae_rgb255": 6.006387761592067,
+          "flip_mean": 0.006128026441438124,
+          "occupancy": 0.4384699821472168
+        },
+        {
+          "method": "fastatlas_official_shader_port",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.210591155281846,
+            "linf_stretch": 1.2105911664711062,
+            "texture_texel_ratio": 1.08,
+            "texture_texels": 1457520.64,
+            "sae_rgb255": 6.4381435598954715,
+            "flip_mean": 0.006527844403171912,
+            "occupancy": 0.40138339042663573
+          },
+          "runtime_seconds": 3.9308902160008437,
+          "runtime_seconds_all_attempts": 3.9308902160008437,
+          "peak_memory_mib": 312.59625,
+          "peak_memory_mib_all_attempts": 312.59625,
+          "l2_stretch": 1.210591155281846,
+          "linf_stretch": 1.2105911664711062,
+          "texture_texel_ratio": 1.08,
+          "texture_texels": 1457520.64,
+          "sae_rgb255": 6.4381435598954715,
+          "flip_mean": 0.006527844403171912,
+          "occupancy": 0.40138339042663573
+        },
+        {
+          "method": "xatlas_official",
+          "attempted_n": 25,
+          "valid_n": 19,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 19,
+          "failed_assets": [
+            {
+              "asset_id": "cooking_pot",
+              "status": "no_valid_selected_output",
+              "reason": "No independently accepted selected output"
+            },
+            {
+              "asset_id": "majora_mask",
+              "status": "final_qa_failed",
+              "reason": "ContractFailure: Independent native geometry/raster certificate rejected the original selected output"
+            },
+            {
+              "asset_id": "mimikyu",
+              "status": "final_qa_failed",
+              "reason": "ContractFailure: Independent native geometry/raster certificate rejected the original selected output"
+            },
+            {
+              "asset_id": "portal_gun",
+              "status": "no_valid_selected_output",
+              "reason": "No independently accepted selected output"
+            },
+            {
+              "asset_id": "space_maintenance_robot",
+              "status": "no_valid_selected_output",
+              "reason": "No independently accepted selected output"
+            },
+            {
+              "asset_id": "sword-test",
+              "status": "final_qa_failed",
+              "reason": "ContractFailure: Independent native geometry/raster certificate rejected the original selected output"
+            }
+          ],
+          "quality_means": {
+            "l2_stretch": 1.0488607353373554,
+            "linf_stretch": 1.0550475559208108,
+            "texture_texel_ratio": 1.105263157894737,
+            "texture_texels": 1586661.0526315789,
+            "sae_rgb255": 5.141719757275218,
+            "flip_mean": 0.005867026790694676,
+            "occupancy": 0.5687621016251413
+          },
+          "runtime_seconds": 219.66600219473125,
+          "runtime_seconds_all_attempts": 173.6087447839907,
+          "peak_memory_mib": 395.6328125,
+          "peak_memory_mib_all_attempts": 336.36765625,
+          "l2_stretch": 1.0488607353373554,
+          "linf_stretch": 1.0550475559208108,
+          "texture_texel_ratio": 1.105263157894737,
+          "texture_texels": 1586661.0526315789,
+          "sae_rgb255": 5.141719757275218,
+          "flip_mean": 0.005867026790694676,
+          "occupancy": 0.5687621016251413
+        },
+        {
+          "method": "conditioned",
+          "attempted_n": 25,
+          "valid_n": 22,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [
+            {
+              "asset_id": "majora_mask",
+              "status": "final_qa_failed",
+              "reason": "ContractFailure: Independent native geometry/raster certificate rejected the original selected output"
+            },
+            {
+              "asset_id": "mimikyu",
+              "status": "final_qa_failed",
+              "reason": "ContractFailure: Independent native geometry/raster certificate rejected the original selected output"
+            },
+            {
+              "asset_id": "sword-test",
+              "status": "final_qa_failed",
+              "reason": "ContractFailure: Independent native geometry/raster certificate rejected the original selected output"
+            }
+          ],
+          "quality_means": {
+            "l2_stretch": 1.0251138761038945,
+            "linf_stretch": 1.0262524848475676,
+            "texture_texel_ratio": 1.0909090909090908,
+            "texture_texels": 1513285.8181818181,
+            "sae_rgb255": 4.773178837091047,
+            "flip_mean": 0.005204394699169577,
+            "occupancy": 0.623682130466808
+          },
+          "runtime_seconds": 509.26197237271873,
+          "runtime_seconds_all_attempts": 463.9616133679912,
+          "peak_memory_mib": 531.5921519886364,
+          "peak_memory_mib_all_attempts": 513.39046875,
+          "l2_stretch": 1.0251138761038945,
+          "linf_stretch": 1.0262524848475676,
+          "texture_texel_ratio": 1.0909090909090908,
+          "texture_texels": 1513285.8181818181,
+          "sae_rgb255": 4.773178837091047,
+          "flip_mean": 0.005204394699169577,
+          "occupancy": 0.623682130466808
+        },
+        {
+          "method": "standalone",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.0188017682826918,
+            "linf_stretch": 1.0188017718733697,
+            "texture_texel_ratio": 1.08,
+            "texture_texels": 1457520.64,
+            "sae_rgb255": 4.687553552451574,
+            "flip_mean": 0.004921949013369158,
+            "occupancy": 0.6183992481231689
+          },
+          "runtime_seconds": 58.04263388799271,
+          "runtime_seconds_all_attempts": 58.04263388799271,
+          "peak_memory_mib": 509.1571875,
+          "peak_memory_mib_all_attempts": 509.1571875,
+          "l2_stretch": 1.0188017682826918,
+          "linf_stretch": 1.0188017718733697,
+          "texture_texel_ratio": 1.08,
+          "texture_texels": 1457520.64,
+          "sae_rgb255": 4.687553552451574,
+          "flip_mean": 0.004921949013369158,
+          "occupancy": 0.6183992481231689
+        }
+      ],
+      "rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "not_ranked": "controlled equal allocation"
+        },
+        "texture_texels": {
+          "not_ranked": "controlled equal allocation"
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "fastatlas_official_shader_port"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-09
+        }
+      },
+      "published_numeric_rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "fastatlas_official_shader_port"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "absolute_tolerance": 1e-09
+        }
+      }
+    }
+  },
+  "ranking_policy": "User requested numeric best/second regardless of n, with ties; fixed controlled allocations remain unranked. Same presentation policy as prior manuscript.",
+  "columns": [
+    "l2_stretch",
+    "linf_stretch",
+    "texture_texel_ratio",
+    "texture_texels",
+    "sae_rgb255",
+    "flip_mean",
+    "occupancy",
+    "runtime_seconds",
+    "peak_memory_mib"
+  ]
+}

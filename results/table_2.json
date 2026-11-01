@@ -1,0 +1,708 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "release": "published-results-20261101",
+    "source_report_artifact_id": "repo:build/experiments/paper_table2_fresh_box_20261101_v1/results.json",
+    "source_report_sha256": "35ec41aeef883c410f08d2580620c1730f03d919996c2c80e632c400ca113521",
+    "manuscript_artifact_id": "repo:paper/main.tex",
+    "manuscript_sha256": "51b6c2d07c7f97b1e47c3b1ed5895d3fbacd016ffa58d9445945e6acbf9988da",
+    "path_policy": "repo: identifiers are provenance IDs in the study workspace, not bundled files",
+    "method_runs_performed_by_export": 0,
+    "scope": "Published 470-record report, fresh BoxCutter Standalone22, unchanged Sketchfab25 and current historical Table3; no unpublished follow-up ablation"
+  },
+  "table": 2,
+  "mode": "texture-size",
+  "method_display_names": {
+    "chameleon_reference": "Chameleon",
+    "fastatlas_official_shader_port": "FastAtlas",
+    "xatlas_official": "xatlas",
+    "conditioned": "SharedAtlas",
+    "standalone": "Standalone SharedAtlas",
+    "core": "Core (uniform scale)",
+    "adaptive": "+ Adaptive",
+    "full": "Full SharedAtlas"
+  },
+  "groups": {
+    "boxcutter67": {
+      "rows": [
+        {
+          "method": "chameleon_reference",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5238095238095237,
+            "linf_stretch": 1.5238095407471917,
+            "texture_texel_ratio": 0.4049406918612393,
+            "texture_texels": 424611.0909090909,
+            "sae_rgb255": 1.253625889439922,
+            "flip_mean": 0.0028150823411785745,
+            "occupancy": 0.3906631865584386
+          },
+          "runtime_seconds": 1.59611244091436,
+          "runtime_seconds_all_attempts": 1.59611244091436,
+          "peak_memory_mib": 120.59321732954545,
+          "peak_memory_mib_all_attempts": 120.59321732954545,
+          "l2_stretch": 1.5238095238095237,
+          "linf_stretch": 1.5238095407471917,
+          "texture_texel_ratio": 0.4049406918612393,
+          "texture_texels": 424611.0909090909,
+          "sae_rgb255": 1.253625889439922,
+          "flip_mean": 0.0028150823411785745,
+          "occupancy": 0.3906631865584386
+        },
+        {
+          "method": "fastatlas_official_shader_port",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5238095238095237,
+            "linf_stretch": 1.5238095407471917,
+            "texture_texel_ratio": 0.4049406918612393,
+            "texture_texels": 424611.0909090909,
+            "sae_rgb255": 1.253625889439922,
+            "flip_mean": 0.0028150823411785745,
+            "occupancy": 0.3906631865584386
+          },
+          "runtime_seconds": 1.9141738590974868,
+          "runtime_seconds_all_attempts": 1.9141738590974868,
+          "peak_memory_mib": 120.65269886363636,
+          "peak_memory_mib_all_attempts": 120.65269886363636,
+          "l2_stretch": 1.5238095238095237,
+          "linf_stretch": 1.5238095407471917,
+          "texture_texel_ratio": 0.4049406918612393,
+          "texture_texels": 424611.0909090909,
+          "sae_rgb255": 1.253625889439922,
+          "flip_mean": 0.0028150823411785745,
+          "occupancy": 0.3906631865584386
+        },
+        {
+          "method": "xatlas_official",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5219287270364399,
+            "linf_stretch": 1.538532996230465,
+            "texture_texel_ratio": 0.3538317246870561,
+            "texture_texels": 371019.45454545453,
+            "sae_rgb255": 1.2544592965058765,
+            "flip_mean": 0.0028114623538303104,
+            "occupancy": 0.4286427615560964
+          },
+          "runtime_seconds": 6.781664949992608,
+          "runtime_seconds_all_attempts": 6.781664949992608,
+          "peak_memory_mib": 116.48703835227273,
+          "peak_memory_mib_all_attempts": 116.48703835227273,
+          "l2_stretch": 1.5219287270364399,
+          "linf_stretch": 1.538532996230465,
+          "texture_texel_ratio": 0.3538317246870561,
+          "texture_texels": 371019.45454545453,
+          "sae_rgb255": 1.2544592965058765,
+          "flip_mean": 0.0028114623538303104,
+          "occupancy": 0.4286427615560964
+        },
+        {
+          "method": "conditioned",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5212368252712267,
+            "linf_stretch": 1.5228310046561386,
+            "texture_texel_ratio": 0.2245502471923828,
+            "texture_texels": 235458,
+            "sae_rgb255": 1.1044039367516592,
+            "flip_mean": 0.002787081616671375,
+            "occupancy": 0.6579433376441693
+          },
+          "runtime_seconds": 215.61305080454488,
+          "runtime_seconds_all_attempts": 215.61305080454488,
+          "peak_memory_mib": 264.7111150568182,
+          "peak_memory_mib_all_attempts": 264.7111150568182,
+          "l2_stretch": 1.5212368252712267,
+          "linf_stretch": 1.5228310046561386,
+          "texture_texel_ratio": 0.2245502471923828,
+          "texture_texels": 235458,
+          "sae_rgb255": 1.1044039367516592,
+          "flip_mean": 0.002787081616671375,
+          "occupancy": 0.6579433376441693
+        },
+        {
+          "method": "standalone",
+          "attempted_n": 22,
+          "valid_n": 22,
+          "complete_measurement_n": 22,
+          "valid_complete_measurement_n": 22,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.4734158832807416,
+            "linf_stretch": 1.4734159021781366,
+            "texture_texel_ratio": 0.2423267364501953,
+            "texture_texels": 254098,
+            "sae_rgb255": 0.3634020973912189,
+            "flip_mean": 0.0009867843135990288,
+            "occupancy": 0.6505359984310061
+          },
+          "runtime_seconds": 102.99878087727235,
+          "runtime_seconds_all_attempts": 102.99878087727235,
+          "peak_memory_mib": 411.90536221590907,
+          "peak_memory_mib_all_attempts": 411.90536221590907,
+          "l2_stretch": 1.4734158832807416,
+          "linf_stretch": 1.4734159021781366,
+          "texture_texel_ratio": 0.2423267364501953,
+          "texture_texels": 254098,
+          "sae_rgb255": 0.3634020973912189,
+          "flip_mean": 0.0009867843135990288,
+          "occupancy": 0.6505359984310061
+        }
+      ],
+      "rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-12
+        },
+        "texture_texels": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-09
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "xatlas_official"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "full_population_n": 22,
+          "absolute_tolerance": 1e-09
+        }
+      },
+      "published_numeric_rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "texture_texels": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "xatlas_official"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "absolute_tolerance": 1e-09
+        }
+      }
+    },
+    "sketchfab64": {
+      "rows": [
+        {
+          "method": "chameleon_reference",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.522392026578075,
+            "linf_stretch": 1.5223920435494118,
+            "texture_texel_ratio": 0.8622909545898437,
+            "texture_texels": 1033358.24,
+            "sae_rgb255": 8.828749538161011,
+            "flip_mean": 0.008704345045844093,
+            "occupancy": 0.34834099739480606
+          },
+          "runtime_seconds": 5.021583180003799,
+          "runtime_seconds_all_attempts": 5.021583180003799,
+          "peak_memory_mib": 235.86375,
+          "peak_memory_mib_all_attempts": 235.86375,
+          "l2_stretch": 1.522392026578075,
+          "linf_stretch": 1.5223920435494118,
+          "texture_texel_ratio": 0.8622909545898437,
+          "texture_texels": 1033358.24,
+          "sae_rgb255": 8.828749538161011,
+          "flip_mean": 0.008704345045844093,
+          "occupancy": 0.34834099739480606
+        },
+        {
+          "method": "fastatlas_official_shader_port",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.5128092689960846,
+            "linf_stretch": 1.5128092857577429,
+            "texture_texel_ratio": 0.8448300170898437,
+            "texture_texels": 1017629.6,
+            "sae_rgb255": 8.90564292723605,
+            "flip_mean": 0.008621243874076754,
+            "occupancy": 0.3550088175537812
+          },
+          "runtime_seconds": 6.756124823999126,
+          "runtime_seconds_all_attempts": 6.756124823999126,
+          "peak_memory_mib": 236.32921875,
+          "peak_memory_mib_all_attempts": 236.32921875,
+          "l2_stretch": 1.5128092689960846,
+          "linf_stretch": 1.5128092857577429,
+          "texture_texel_ratio": 0.8448300170898437,
+          "texture_texels": 1017629.6,
+          "sae_rgb255": 8.90564292723605,
+          "flip_mean": 0.008621243874076754,
+          "occupancy": 0.3550088175537812
+        },
+        {
+          "method": "xatlas_official",
+          "attempted_n": 25,
+          "valid_n": 19,
+          "complete_measurement_n": 19,
+          "valid_complete_measurement_n": 19,
+          "failed_assets": [
+            {
+              "asset_id": "cooking_pot",
+              "status": "invalid",
+              "reason": null
+            },
+            {
+              "asset_id": "majora_mask",
+              "status": "invalid",
+              "reason": null
+            },
+            {
+              "asset_id": "mimikyu",
+              "status": "invalid",
+              "reason": null
+            },
+            {
+              "asset_id": "portal_gun",
+              "status": "invalid",
+              "reason": null
+            },
+            {
+              "asset_id": "space_maintenance_robot",
+              "status": "invalid",
+              "reason": null
+            },
+            {
+              "asset_id": "sword-test",
+              "status": "invalid",
+              "reason": null
+            }
+          ],
+          "quality_means": {
+            "l2_stretch": 1.5256325551296177,
+            "linf_stretch": 1.5396412807340267,
+            "texture_texel_ratio": 0.48415438752425344,
+            "texture_texels": 655342.7894736842,
+            "sae_rgb255": 8.56011364481964,
+            "flip_mean": 0.009119233180842313,
+            "occupancy": 0.5689120311907181
+          },
+          "runtime_seconds": 109.90014272105059,
+          "runtime_seconds_all_attempts": null,
+          "peak_memory_mib": 220.01891447368422,
+          "peak_memory_mib_all_attempts": null,
+          "l2_stretch": 1.5256325551296177,
+          "linf_stretch": 1.5396412807340267,
+          "texture_texel_ratio": 0.48415438752425344,
+          "texture_texels": 655342.7894736842,
+          "sae_rgb255": 8.56011364481964,
+          "flip_mean": 0.009119233180842313,
+          "occupancy": 0.5689120311907181
+        },
+        {
+          "method": "conditioned",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.4907231721807863,
+            "linf_stretch": 1.4924727374322897,
+            "texture_texel_ratio": 0.4088318347930908,
+            "texture_texels": 533532.2,
+            "sae_rgb255": 8.42563001821893,
+            "flip_mean": 0.008281322058755904,
+            "occupancy": 0.6692600314284374
+          },
+          "runtime_seconds": 848.0303347680042,
+          "runtime_seconds_all_attempts": 848.0303347680042,
+          "peak_memory_mib": 456.10375,
+          "peak_memory_mib_all_attempts": 456.10375,
+          "l2_stretch": 1.4907231721807863,
+          "linf_stretch": 1.4924727374322897,
+          "texture_texel_ratio": 0.4088318347930908,
+          "texture_texels": 533532.2,
+          "sae_rgb255": 8.42563001821893,
+          "flip_mean": 0.008281322058755904,
+          "occupancy": 0.6692600314284374
+        },
+        {
+          "method": "standalone",
+          "attempted_n": 25,
+          "valid_n": 25,
+          "complete_measurement_n": 25,
+          "valid_complete_measurement_n": 25,
+          "failed_assets": [],
+          "quality_means": {
+            "l2_stretch": 1.4886760144224993,
+            "linf_stretch": 1.4886760327797355,
+            "texture_texel_ratio": 0.4162374687194824,
+            "texture_texels": 562274.12,
+            "sae_rgb255": 4.83855269989107,
+            "flip_mean": 0.004678599627222866,
+            "occupancy": 0.653760993858131
+          },
+          "runtime_seconds": 2639.259458023999,
+          "runtime_seconds_all_attempts": 2639.259458023999,
+          "peak_memory_mib": 746.21140625,
+          "peak_memory_mib_all_attempts": 746.21140625,
+          "l2_stretch": 1.4886760144224993,
+          "linf_stretch": 1.4886760327797355,
+          "texture_texel_ratio": 0.4162374687194824,
+          "texture_texels": 562274.12,
+          "sae_rgb255": 4.83855269989107,
+          "flip_mean": 0.004678599627222866,
+          "occupancy": 0.653760993858131
+        }
+      ],
+      "rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-12
+        },
+        "texture_texels": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-09
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "full_population_n": 25,
+          "absolute_tolerance": 1e-09
+        }
+      },
+      "published_numeric_rankings": {
+        "l2_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "linf_stretch": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-05
+        },
+        "texture_texel_ratio": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "texture_texels": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "sae_rgb255": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 1e-06
+        },
+        "flip_mean": {
+          "best_bold": [
+            "standalone"
+          ],
+          "second_underline": [
+            "conditioned"
+          ],
+          "absolute_tolerance": 5e-07
+        },
+        "occupancy": {
+          "best_bold": [
+            "conditioned"
+          ],
+          "second_underline": [
+            "standalone"
+          ],
+          "absolute_tolerance": 1e-12
+        },
+        "runtime_seconds": {
+          "best_bold": [
+            "chameleon_reference"
+          ],
+          "second_underline": [
+            "fastatlas_official_shader_port"
+          ],
+          "absolute_tolerance": 1e-09
+        },
+        "peak_memory_mib": {
+          "best_bold": [
+            "xatlas_official"
+          ],
+          "second_underline": [
+            "chameleon_reference"
+          ],
+          "absolute_tolerance": 1e-09
+        }
+      }
+    }
+  },
+  "ranking_policy": "User requested numeric best/second regardless of n, with ties; fixed controlled allocations remain unranked. Same presentation policy as prior manuscript.",
+  "columns": [
+    "l2_stretch",
+    "linf_stretch",
+    "texture_texel_ratio",
+    "texture_texels",
+    "sae_rgb255",
+    "flip_mean",
+    "occupancy",
+    "runtime_seconds",
+    "peak_memory_mib"
+  ]
+}

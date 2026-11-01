@@ -1,0 +1,21 @@
+{
+  "version": "fresh-fixed-budget-full47-v1",
+  "output_root": "build/experiments/fixed_budget_full47_v1",
+  "worker_root": "build/fb47",
+  "datasets": {"boxcutter67": 22, "sketchfab64": 25},
+  "methods": ["chameleon_reference", "fastatlas_official_shader_port", "xatlas_official", "conditioned", "standalone"],
+  "expected_algorithm_attempts": 235,
+  "outer_workers": 2,
+  "blas_threads_per_worker": 2,
+  "native_timeout_seconds": 600,
+  "sample_interval_seconds": 0.1,
+  "gutter_px": 4,
+  "protocol": "paper-max-quality",
+  "quality_reporting": {"sae_samples": 200000, "render_size": 512, "pixels_per_degree": 67.0, "padding": 2, "comparison_absolute_tolerance": 0.00000001, "comparison_relative_tolerance": 0.000000001},
+  "formal_prefix": [{"dataset": "boxcutter67", "asset_id": "dapper_bird", "method": "chameleon_reference"}, {"dataset": "boxcutter67", "asset_id": "dapper_bird", "method": "conditioned"}],
+  "construction_scope": "fresh raw input through actual ordinary RGB8 output; default conditioned includes its original source preflight, all methods include their entire intrinsic construction, search and decision quality; excludes independent common final QA and integrity-report hashing",
+  "barrier": "All 235 algorithm processes terminate before serial artifact freezing and independent common QA",
+  "no_fitting_or_reuse": true,
+  "old_outputs_are_QA_only": true,
+  "old_or_table2_files_modified": false
+}

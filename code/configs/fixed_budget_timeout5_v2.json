@@ -1,0 +1,26 @@
+{
+  "version": "fixed-budget-five-complete-method-supplements-v2",
+  "source_control": "build/experiments/fixed_budget_full47_v1",
+  "source_runner_sha256": "01320c96add1bcb3144eed07d42c3e3b8592962949d222e2adea7459626ef4f3",
+  "output_root": "build/experiments/fixed_budget_timeout5_v2",
+  "worker_root": "build/fbt5",
+  "algorithm_indices": [117, 118, 158, 182, 183],
+  "expected_identities": {
+    "117": ["sketchfab64", "chinese_chess", "xatlas_official"],
+    "118": ["sketchfab64", "chinese_chess", "conditioned"],
+    "158": ["sketchfab64", "jar_with_dragon", "conditioned"],
+    "182": ["sketchfab64", "patch_of_heaven", "xatlas_official"],
+    "183": ["sketchfab64", "patch_of_heaven", "conditioned"]
+  },
+  "native_timeout_seconds": 21600,
+  "timeout_policy": "New explicitly authorized six-hour protection per subprocess, not a claim about the historical watchdog. Replace only the four construction timeout keyword values; search parameters and budgets are unchanged.",
+  "outer_workers": 2,
+  "blas_threads_per_worker": 2,
+  "sample_interval_seconds": 0.1,
+  "final_QA_workers": 1,
+  "final_overlay_n": 235,
+  "replacement_policy": "Use all five fresh complete methods and their own actual costs regardless of success/failure; retain230 uncensored original entries; never stitch old/new child work or add old600-second attempt costs to a fresh per-method runtime.",
+  "final_QA_policy": "After all five algorithm processes exit and freeze, run the corrected common QA once on the235-entry overlay in index order. Preserve native rejection/failed attempts. Include all240 measured attempts in a separate campaign ledger.",
+  "old_results_modified": false,
+  "table2_modified": false
+}
