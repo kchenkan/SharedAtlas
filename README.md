@@ -1,10 +1,12 @@
 # SharedAtlas: Quality-Preserving Texture-Size Reduction with Completed-Atlas Feedback
 
-**[▶ Watch on YouTube](https://www.youtube.com/watch?v=FoEE1veERIs)** · [Download the full video (MP4 · 2:00 · 1080p)](https://raw.githubusercontent.com/kchenkan/SharedAtlas/main/assets/SharedAtlas_MPV_cr.mp4)
-
 **Kan Chen · Jeannie S. A. Lee · Raymond Chan**<br>
 Singapore Institute of Technology, Singapore<br>
 Proceedings of the [**33rd International Conference on Multimedia Modeling**](https://link.springer.com/conference/mmm) (MMM 2027)
+
+[![Animated SharedAtlas comparison — watch the full video on YouTube](assets/SharedAtlas_preview.gif)](https://www.youtube.com/watch?v=FoEE1veERIs)
+
+**[▶ Watch on YouTube](https://www.youtube.com/watch?v=FoEE1veERIs)** · [Download the full video (MP4 · 2:00 · 1080p)](https://raw.githubusercontent.com/kchenkan/SharedAtlas/main/assets/SharedAtlas_MPV_cr.mp4)
 
 [Run the code](#quick-start) · [Method](docs/METHOD.md) · [Tables 1–3](results/TABLES.md) · [Per-asset results](results/README.md) · [Benchmark data](data/README.md) · [BibTeX](docs/CITATION.md) · [MIT license](LICENSE)
 
