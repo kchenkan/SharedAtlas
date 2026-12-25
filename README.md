@@ -1,6 +1,6 @@
 # SharedAtlas: Quality-Preserving Texture-Size Reduction with Completed-Atlas Feedback
 
-**[▶ Watch the video preview (2:00 · 1080p)](https://cdn.jsdelivr.net/gh/kchenkan/SharedAtlas@main/assets/SharedAtlas_MPV_cr.mp4)** · [MP4 on GitHub](assets/SharedAtlas_MPV_cr.mp4)
+**[▶ Watch the 14-second preview](assets/SharedAtlas_preview.gif)** · [Download the full video (MP4 · 2:00 · 1080p)](https://raw.githubusercontent.com/kchenkan/SharedAtlas/main/assets/SharedAtlas_MPV_cr.mp4)
 
 **Kan Chen · Jeannie S. A. Lee · Raymond Chan**<br>
 Singapore Institute of Technology, Singapore<br>
