@@ -2,10 +2,13 @@
 code/build*/
 code/.venv/
 code/runs/
+code/python/*.egg-info/
 code/**/__pycache__/
 *.pyc
 # Third-party data is acquired locally under its own terms
 code/data/external/
 data/raw/
 data/private_inputs/
+/local_inputs/
+/new_runs/
 *.zip

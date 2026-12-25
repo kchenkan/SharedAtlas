@@ -1,19 +1,16 @@
-# Programs and reproduction boundaries
+# Running SharedAtlas
 
-This release contains **both SharedAtlas programs**: the baseline-conditioned
-method (`conditioned`) and Standalone SharedAtlas (`standalone`), each in
-fixed-budget and texture-size mode. They are Python orchestration plus the
-in-tree C++ evaluator/packers, not just three competitor implementations.
+Choose [`run_conditioned.py`](../code/run_conditioned.py) to build reference
+atlases with Chameleon, FastAtlas, and xatlas and set per-asset quality bounds.
+Choose [`run_standalone.py`](../code/run_standalone.py) to generate initial
+layouts directly from the input without running the fast packers.
 
-The public adapter is `code/release_runner.py`. It is a **new, relocatable
-single-asset orchestration layer** over the frozen numerical functions. It is
-not a launcher for any author's experiment directory. It defaults to printing
-a plan; `--execute` is required to start an algorithm or final verification.
-No experiment, test, native check, rendering, or compilation was run while
-preparing this adapter because an independent measurement was in progress.
-Its current validation status is source-level review, not an executed smoke
-test. Preserve this qualification until release validation is performed in an
-uncontended environment.
+Both scripts use the same C++ build and [Python runner](../code/release_runner.py).
+In the examples below, `python run_conditioned.py` is equivalent to
+`python release_runner.py --method conditioned`; the same applies to
+`run_standalone.py` and `--method standalone`. Both modes support plan-only
+invocations. Construction and verification each require an explicit `--execute`.
+See [release checks](../RELEASE_STATUS.md) for the scope of validation.
 
 ## 1. Build and runtime
 
@@ -204,12 +201,6 @@ All four construction routes remain available; this limitation concerns the
 new public QA orchestration, not a rerun or reclassification of
 the authoritative frozen paper outputs.
 
-This wrapper's new verification orchestration has not yet been executed as
-part of release preparation. The original frozen study QA implementations
-and results remain authoritative evidence for the paper. An executed public
-smoke test and independent review are needed before representing this new
-adapter as release-tested; source-level integration alone is not that test.
-
 For the 47-input cohort, invoke the construction command separately for each
 manifest entry and use unique output directories. Preserve every attempt,
 including no-feasible-output, native failures, timeouts and missing resource
@@ -257,14 +248,13 @@ not one unchanged executable invocation:
 * Standalone texture size: Sketchfab `s25a` and fresh uniform Box `b22f1`, both
   with their own raw-to-actual-RGB8 cost and actual output metrics. Old Box
   `perf22v2` candidate-replay results are not the final Table 2 row.
-* Table 3: the current paper's accepted historical ablation/matched scopes.
-  The separate live `a3u1` study is excluded from this release's paper results.
+* Table 3: the cumulative ablation on 22 BoxCutter and 24 Sketchfab assets
+  with matched initial layouts.
 
-Use the supplied current result ledger/CSV exports for the exact paper
-aggregates, ranks, paired comparisons and per-record output/cost provenance.
-New adapter runs produce **new** outputs and new clocks. Do not paste their
-timings onto an old UV layout, fitted texture or figure; do not claim bitwise
-paper reproduction just because an aggregate rounds to the same number.
+See [Tables 1–3](../results/TABLES.md) for the paper values and the
+[JSON exports](../results/README.md) for full-precision aggregates, ranks,
+paired comparisons and per-record output/cost provenance. Each new run
+produces its own output and timing record.
 
 ## 7. Source closure and historical entrypoints
 

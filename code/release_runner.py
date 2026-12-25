@@ -609,7 +609,7 @@ def execute(plan: dict) -> None:
 
 
 def parser() -> argparse.ArgumentParser:
-    result = argparse.ArgumentParser(description=__doc__)
+    result = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     result.add_argument("--method", choices=("conditioned", "standalone"), required=True)
     result.add_argument("--mode", choices=("fixed-budget", "texture-size"), required=True)
     result.add_argument("--mesh", type=Path, required=True, help="Triangulated OBJ with complete face-corner source UVs")
@@ -626,7 +626,7 @@ def parser() -> argparse.ArgumentParser:
 
 if __name__ == "__main__":
     if sys.argv[1:2] == ["verify"]:
-        verification = argparse.ArgumentParser(description="Separate actual-output QA; no algorithm/search/timing rerun")
+        verification = argparse.ArgumentParser(description="Separate actual-output QA; no algorithm/search/timing rerun", allow_abbrev=False)
         verification.add_argument("--run-dir", type=Path, required=True)
         verification.add_argument("--execute", action="store_true")
         arguments = verification.parse_args(sys.argv[2:])

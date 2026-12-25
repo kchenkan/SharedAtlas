@@ -190,7 +190,7 @@ if(SHAREDATLAS_BUILD_TESTS)
   find_package(Python3 COMPONENTS Interpreter)
   if(Python3_Interpreter_FOUND)
     add_test(
-      NAME "M5 Python dataset statistics and plot tests"
+      NAME "SharedAtlas public entry point tests"
       COMMAND ${CMAKE_COMMAND} -E env
               "PYTHONPATH=${CMAKE_CURRENT_SOURCE_DIR}/python"
               ${Python3_EXECUTABLE} -m unittest discover

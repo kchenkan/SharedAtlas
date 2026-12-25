@@ -4,7 +4,7 @@ import runpy
 import sys
 
 if __name__ == "__main__":
-    if "--method" in sys.argv[1:]:
+    if any(arg.partition("=")[0] == "--method" for arg in sys.argv[1:]):
         raise SystemExit("This entrypoint selects conditioned SharedAtlas; omit --method")
     if sys.argv[1:2] != ["verify"]:
         sys.argv[1:1] = ["--method", "conditioned"]

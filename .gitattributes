@@ -1,0 +1,11 @@
+# The release checks source and export hashes on disk, including on Windows.
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.obj text eol=lf
+*.cff text eol=lf
+*.bib text eol=lf
+*.png binary
+.gitignore text eol=lf
+.gitattributes text eol=lf
+CMakeLists.txt text eol=lf

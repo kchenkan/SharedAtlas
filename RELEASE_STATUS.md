@@ -1,19 +1,18 @@
-# Release snapshot and validation status
+# SharedAtlas release checks
 
-Prepared 2026-11-01 for the current SharedAtlas manuscript.
+## Recorded paper results
 
-| Item | Status |
-| --- | --- |
-| Project page | Markdown repository landing page and GitHub Pages entry/configuration supplied |
-| Paper results | Current 470-record authoritative snapshot, including fresh BoxCutter Standalone22 and unchanged Sketchfab25 |
-| Ablation | Current historical Table 3, 22 BoxCutter / 24 Sketchfab assets; live follow-up excluded |
-| Programs | Both method variants and both modes; original C++/Python numerical sources plus new opt-in portable administration |
-| Recorded source bindings | Original full search `bf29d9fc…`, native-certified search `f80d3835…`, fresh fitted standalone `454374c3…` |
-| New public adapter | Source-level review; default plan-only; explicit execution required |
-| Execution validation | No build, algorithm run, rendering, native QA or execution test during this preparation, while the separate experiment was measuring |
-| Raw benchmark data | Acquired separately; 47-input manifest/checksums and preparation instructions included |
-| Remote publication | Local package only; no repository/site created or uploaded |
+The [MMM 2027 tables](results/TABLES.md) cover five methods, 47 assets and two modes (470 records). The cumulative ablation uses 138 records from 22 BoxCutter and 24 Sketchfab assets. The [export manifest](results/export_manifest.json) identifies the frozen input report and manuscript snapshot used for the original data export.
 
-The recorded results are evidence from the completed studies, with their existing output–quality–cost bindings. The new adapter creates a new result batch; its implementation and verification limits are described in [REPRODUCTION.md](code_docs/REPRODUCTION.md). In particular, strict native-four execution is not advertised as a replay of SawSword's separately accepted three-texel published output.
+The recorded tables include one three-texel gutter fallback. The public runner uses a strict four-texel check for new runs. See [reproduction details](code_docs/REPRODUCTION.md) for input requirements, measurement scope, and limits of the separate verifier.
 
-The authors' main source tree, manuscript, frozen studies, and running follow-up experiment are not modified by this package preparation.
+## Public entry points
+
+Both [conditioned](code/run_conditioned.py) and [standalone](code/run_standalone.py) commands support fixed-budget and texture-size plans. From the repository root, run:
+
+```powershell
+python -B -m unittest discover -s code/python/tests -v
+python -X utf8 results/render_tables.py
+```
+
+The first command checks all four plans and rejects attempts to override the selected implementation. The second prints the published tables using only the Python standard library. These checks do not run the native algorithms or establish end-to-end reproduction of the measurements.

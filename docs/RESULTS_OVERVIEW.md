@@ -1,6 +1,6 @@
 # Results overview
 
-This release follows the current manuscript and the frozen `paper-table2-fresh-box-standalone-20261101-v1` result ledger. It includes **22 BoxCutter assets and 25 Sketchfab assets**, five methods, and two modes: 470 final method–asset–mode records. The current Table 3 is the historical matched-initialization ablation described below; an ongoing follow-up ablation is not included.
+The [MMM 2027 paper](CITATION.md) reports **22 BoxCutter assets and 25 Sketchfab assets**, five methods, and two modes: 470 method–asset–mode records. [Tables 1–3](../results/TABLES.md) include the fixed-budget and texture-size results and the matched-initialization ablation.
 
 ## Texture-size reduction
 
@@ -53,9 +53,9 @@ Across the five methods, fixed-budget results contain 226 accepted outputs out o
 - xatlas retains six failures per mode. Fixed-budget failures involve multi-atlas or geometry checks; texture-size failures involve raster validation.
 - SawSword, distinct from Sword-test, is the single accepted three-texel gutter fallback in texture-size mode. The existing-output acceptance did not create a new method runtime.
 
-Every final record binds its output UVs, dimensions, RGB8 pixels, quality, storage, and corresponding complete construction cost. A repaired output uses its own measured cost. The original attempts, supplements, failures, and unavailable measurements remain in provenance rather than being silently replaced or combined into synthetic timings.
+Each accepted output is linked to its UVs, dimensions, RGB8 pixels, quality, storage, and measured construction cost. The original attempts, supplements, failures, and missing measurements are retained in the [records](../results/final_records.json) and [summary](../results/summary.json).
 
-## Current Table 3 scope
+## Table 3: cumulative ablation
 
 The published ablation is a cumulative texture-size comparison on **22 BoxCutter and 24 Sketchfab assets with matched historical initial layouts**:
 

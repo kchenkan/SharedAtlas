@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use the SharedAtlas code or results, please cite our MMM 2027 paper."
+type: software
+title: SharedAtlas
+repository-code: "https://github.com/kchenkan/SharedAtlas"
+license: MIT
+authors: &authors
+  - family-names: Chen
+    given-names: Kan
+    orcid: "https://orcid.org/0000-0003-3628-6699"
+    affiliation: Singapore Institute of Technology
+  - family-names: Lee
+    given-names: Jeannie S. A.
+    orcid: "https://orcid.org/0000-0002-0262-308X"
+    affiliation: Singapore Institute of Technology
+  - family-names: Chan
+    given-names: Raymond
+    orcid: "https://orcid.org/0000-0001-9390-2123"
+    affiliation: Singapore Institute of Technology
+preferred-citation:
+  type: conference-paper
+  title: "SharedAtlas: Quality-Preserving Texture-Size Reduction with Completed-Atlas Feedback"
+  authors: *authors
+  collection-title: "Proceedings of the 33rd International Conference on Multimedia Modeling (MMM 2027)"
+  conference:
+    name: "33rd International Conference on Multimedia Modeling (MMM 2027)"
+    website: "https://link.springer.com/conference/mmm"
+  year: 2027
